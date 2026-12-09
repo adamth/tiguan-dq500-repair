@@ -71,7 +71,7 @@ Check part numbers against your VIN with a VW parts counter. VW supersedes them 
 | --- | --- | --- | --- |
 | Clutch pressure sensors | Bosch originals are listed as SMP132-532; aftermarket kits are sold for "DQ380 / DQ381 / DQ500" | Replace as a pair | **LuK** replacement sensors |
 | Sensor seals | Come with the sensors | New | New |
-| DSG fluid | G 055 529 A2 (or an equivalent that meets the spec) | – | Just under 5.5 L |
+| DSG fluid | G 055 529 A2 (or an equivalent that meets the spec) | – | Penrite DCT fluid from DIY Motorsport's DQ500 service kit. Just under 5.5 L |
 | **Oil filter** | 0BH 325 183 B | New | **Replaced** |
 | **Oil filter O-ring** | N 910 845 01 (0GC number) | New | **Replaced** |
 | Main drain plug washer | N 043 809 2 (0GC number) | New | Replaced |
@@ -89,6 +89,8 @@ Check part numbers against your VIN with a VW parts counter. VW supersedes them 
 ### How much oil
 
 My refill took **just under 5.5 L**. That matches the published **service fill of 5.5 L** for the 0DL. The factory (dry) fill is **6.9–7.1 L** ([Olyslager data via Den Hartog](https://www.denhartogbv.com/productadvies/volkswagen-tiguan-tiguan-2-0-tsi-169-kw-4motion-pf-2017-tm-2020/)). The overflow sets the final level, not the amount you pour in. Buy 6–7 L so you don't run short mid-fill. If you have to drain and refill again (I did, see [Tips](#tips-i-wish-id-known)), you'll need another full fill.
+
+I bought the **DSG Transmission Service Kit (DQ500)** from DIY Motorsport, Penrite Plus option, for **A$225 plus A$25 shipping**. The listing said 7 L, but mine arrived with 6 L. That's enough for one refill, but not if you have to redo it.
 
 ---
 
