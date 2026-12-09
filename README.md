@@ -137,7 +137,6 @@ I bought the **DSG Transmission Service Kit (DQ500)** from DIY Motorsport, Penri
 | Fill hose with a DQ500 drain-hole adapter, plus a hand pump **or** the [bottle trick](#filling-without-a-pump-the-bottle-trick). **Not** the Penrite Little Mate | Filling from underneath |
 | Soldering station, high-temp solder, flux, magnifier | Swapping the sensors (option A) |
 | Trolley jack and **4 jack stands** (what I used), or 2 front ramps | Room underneath. See [Getting the car up](#before-you-start-getting-the-car-up) |
-| Battery charger or maintainer | Keeps the voltage up for the scan tool work |
 | Something padded to rest the mechatronic on | The sensors face down and mustn't take any weight |
 
 **The bit socket sets I bought.** All from Amazon Australia, about A$25 each, and all did the job well. Between them they cover every Torx, hex and triple-square fitting in this repair:
@@ -317,7 +316,7 @@ Keep it gentle: a plastic bottle can split under full compressor pressure. Use t
 
 ### 7. Check the new sensors and clear codes
 
-From here on it's scan tool work. Lower the car onto flat ground and connect a **battery charger**; keep it on for all the remaining steps. Don't drive the car until the basic setting has completed.
+From here on it's scan tool work. Lower the car onto flat ground. Don't drive the car until the basic setting has completed.
 
 On the Autophix 9610, open the **transmission control unit** (VW address 02). The screens inside it are titled *02-Read Fault Codes*, *Datastream* (live data) and *05-Basic Settings*.
 
@@ -409,7 +408,6 @@ All of these showed up on my car during the relearn, and none turned out to be a
 - **Replace the oil filter O-ring, not just the filter.**
 - **Start the engine before going into Basic Settings.** Cheap scan tools show a generic communication error when the gearbox refuses a function.
 - **Set the oil level with the car level**, back on its wheels on flat ground.
-- **Keep a battery charger on** for all of the scan tool work.
 - **No sealant**, anywhere.
 - **Expect scary codes** during the relearn. They clear.
 
