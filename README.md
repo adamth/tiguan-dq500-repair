@@ -107,7 +107,7 @@ My refill took **just under 5.5 L**. That matches the published **service fill o
 | T20 Torx | 12 contact plate screws |
 | Torque screwdriver (1–10 Nm) | The small bench torques |
 | Torque wrench and angle gauge | Most bolts are torque plus angle |
-| Fill hose with a DQ500 drain-hole adapter, plus a hand pump **or** the [bottle trick](#filling-without-a-pump-the-bottle-trick) | Filling from underneath |
+| Fill hose with a DQ500 drain-hole adapter, plus a hand pump **or** the [bottle trick](#filling-without-a-pump-the-bottle-trick). **Not** the Penrite Little Mate | Filling from underneath |
 | Soldering station, high-temp solder, flux, magnifier | Swapping the sensors (option A) |
 | Battery charger or maintainer | Keeps the voltage up for the scan tool work |
 | Something padded to rest the mechatronic on | The sensors face down and mustn't take any weight |
@@ -250,7 +250,7 @@ Watch the transmission oil temperature in the scan tool's live data. A little oi
 
 #### Filling without a pump: the bottle trick
 
-My new hand pump shed masses of metal flakes into the fresh oil. You can see the glitter through the whole pan here, and I had to drain it all and start again:
+**Avoid the Penrite Little Mate pump (EQLMP).** Mine was brand new and pumped masses of metal flakes straight into the fresh oil. You can see the glitter through the whole pan here, and I had to drain it all and start again. It's junk: don't let one near a DSG.
 
 <img src="images/06-metal-flakes-from-pump.jpg" alt="Drain pan of fresh DSG fluid full of fine glittering metal flakes from a new hand pump" width="420">
 
@@ -331,7 +331,7 @@ All of these showed up on my car during the relearn, and none turned out to be a
 
 ## Tips I wish I'd known
 
-- **Don't trust a new hand pump.** Mine put masses of metal flakes into the fresh oil, so I had to drain it and refill with clean oil. Metal in the oil is one of the things that kills these sensors. Either pump some fluid into a clean glass jar first and check it, or skip the pump and use the [compressed-air bottle trick](#filling-without-a-pump-the-bottle-trick).
+- **Don't use the Penrite Little Mate pump.** My brand-new one put masses of metal flakes into the fresh oil, so I had to drain it and refill with clean oil. Metal in the oil is one of the things that kills these sensors. Either pump some fluid into a clean glass jar first and check it, or skip the pump and use the [compressed-air bottle trick](#filling-without-a-pump-the-bottle-trick).
 - **Replace the oil filter O-ring, not just the filter.**
 - **My overflow pipe was black.** The manual for the related 0GC gearbox describes beige and red pipes with different instructions, but nothing covers a black one. I left it screwed in hand-tight and set the level as above.
 - **Start the engine before going into Basic Settings.** Cheap scan tools show a generic communication error when the gearbox refuses a function.
