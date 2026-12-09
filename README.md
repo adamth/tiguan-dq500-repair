@@ -112,6 +112,14 @@ My refill took **just under 5.5 L**. That matches the published **service fill o
 | Battery charger or maintainer | Keeps the voltage up for the scan tool work |
 | Something padded to rest the mechatronic on | The sensors face down and mustn't take any weight |
 
+**The bit socket sets I bought.** All from Amazon Australia, about A$25 each, and all did the job well. Between them they cover every Torx, hex and triple-square fitting in this repair:
+
+| Set | Covers | Price paid |
+| --- | --- | --- |
+| WORKPRO 13-piece Torx bit socket set (T8–T60) | T20 contact plate screws, T30 mechatronic bolts and control unit screws | A$25.49 |
+| MIXPOWER 13-piece hex bit socket set | Hex fittings: overflow pipe and main drain plug | A$25.47 |
+| CASOMAN 10-piece triple-square (XZN) bit socket set, M4–M18 | M8 triple-square mechatronic drain plug | A$26.67 |
+
 ### The scan tool: what it needs to do
 
 Whatever you use, it has to:
