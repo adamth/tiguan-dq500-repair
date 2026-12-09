@@ -359,7 +359,7 @@ If you select a function and the conditions aren't met, the Autophix doesn't tel
 
 <img src="images/05-communication-error.jpg" alt="Autophix: Error in communication with vehicle ECU, check ignition, tester connection and battery" width="420">
 
-For me, that happened when I tried the basic setting with only the ignition on. Once the engine was running, it went through.
+For me, that happened when I tried *Resetting of all adaptation values* with only the ignition on. Once the engine was running, it went through.
 
 **While it runs:**
 
@@ -406,7 +406,7 @@ All of these showed up on my car during the relearn, and none turned out to be a
 - **Don't use a pump with metal parts in it.** Both pumps I tried (an A$45 eBay kit, then a new Penrite Little Mate) put metal flakes into the fresh oil, so I had to drain it and refill with clean oil. Metal in the oil is one of the things that kills these sensors. Buy a kit for its **connectors**, then skip the pump and use the [compressed-air bottle trick](#filling-without-a-pump-the-bottle-trick).
 - **Screw the overflow pipe in all the way, to 3 Nm.** Mine is black. The workshop info for the related 0GC gearbox describes beige and red pipes with slightly different level checks, but says nothing about a black one. It does list 3 Nm for the pipe and says to screw it in until it stops, so that's what I did, and I set the level with the pipe fully in, as above.
 - **Replace the oil filter O-ring, not just the filter.**
-- **Start the engine before going into Basic Settings.** Cheap scan tools show a generic communication error when the gearbox refuses a function.
+- **Start the engine before going into *05-Basic Settings*.** Cheap scan tools show a generic communication error when the gearbox refuses a function.
 - **Set the oil level with the car level**, back on its wheels on flat ground.
 - **No sealant**, anywhere.
 - **Expect scary codes** during the relearn. They clear.
