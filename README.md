@@ -286,6 +286,10 @@ The DQ500 is filled from **underneath**: the fill adapter screws into the main d
 
 <img src="images/06-metal-flakes-from-pump.jpg" alt="Drain pan of fresh DSG fluid full of fine glittering metal flakes from the new eBay hand pump" width="420">
 
+<img src="images/08-ebay-fill-pump-kit.jpg" alt="The A$45 eBay DSG fill kit: a lever-action hand pump with an aluminium handle and metal pump head on a white plastic tank with a hose, next to a red case of fill adapters" width="420">
+
+*The eBay kit I bought (the seller's photo). The pump is what shed the metal. The red case of adapters on the left is the useful part.*
+
 **The connectors are the part you actually need.** The eBay kit was still worth buying for one thing: its red case had all the adapters to connect a hose to the DQ500 drain hole, which are the hard part to find. Once you have an adapter and a hose, you don't need a pump at all. If you can't find a kit, you could probably 3D print an adapter (I haven't tried it). Be very gentle screwing a printed one into the drain hole.
 
 With the adapter and hose, this worked well and cost essentially nothing:
