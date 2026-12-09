@@ -111,6 +111,7 @@ I bought the **DSG Transmission Service Kit (DQ500)** from DIY Motorsport, Penri
 | Torque wrench and angle gauge | Most bolts are torque plus angle |
 | Fill hose with a DQ500 drain-hole adapter, plus a hand pump **or** the [bottle trick](#filling-without-a-pump-the-bottle-trick). **Not** the Penrite Little Mate | Filling from underneath |
 | Soldering station, high-temp solder, flux, magnifier | Swapping the sensors (option A) |
+| Trolley jack and **4 jack stands** (what I used), or 2 front ramps | Room underneath. See [Getting the car up](#getting-the-car-up) |
 | Battery charger or maintainer | Keeps the voltage up for the scan tool work |
 | Something padded to rest the mechatronic on | The sensors face down and mustn't take any weight |
 
@@ -175,6 +176,21 @@ The bolt numbering is only published as pictures. Have these open at the bench: 
 flowchart LR
     A[Check rest<br/>pressures] --> B[Drain] --> C[Remove<br/>mechatronic] --> D[Swap sensors<br/>on the bench] --> E[Refit] --> F[Refill &<br/>set level] --> G[Basic<br/>setting] --> H[Adaptation<br/>drive]
 ```
+
+### Getting the car up
+
+You need room underneath to drop the mechatronic, and the car has to be **level** when you set the oil level at the end. I wasn't sure at first whether I even needed to lift it.
+
+**What I did:** a trolley jack and **4 jack stands**, with all four corners at the same height. I did everything, including setting the oil level, with the car up.
+
+**A cheaper way that should work (I haven't tried it):**
+
+1. Drive the front onto **2 ramps** for the drain, the mechatronic work and the first fill. Chock the rear wheels, and put stands under the front jacking points as a backup before you go under.
+2. Pump in about 5.5 L. A little over is fine. Refit the main drain plug.
+3. Get the car off the ramps onto **flat, level ground**. Rolling it back off in **N** with your foot on the brake is better than driving it, because driving before the oil level and basic setting are done can log clutch codes. They clear after the basic setting anyway.
+4. Set the level on the ground as in [step 6](#6-refill-and-set-the-oil-level): engine idling, gears cycled, and at 35–45 °C reach under and open the drain plug. Because you started slightly over, extra oil just runs out until it drips. You shouldn't need to pump more in while lying under the car.
+
+Leave the belly pan off until the level is set. Clearance on the ground is tight, but you only need an arm, a hex key and a shallow tray under the drain plug.
 
 ### 1. Prep and drain
 
@@ -250,7 +266,7 @@ The DQ500 is filled from **underneath** through the main drain hole. The overflo
 1. Fit the **new oil filter and new O-ring** on top.
 2. **Screw the overflow pipe back in, hand-tight.** Without it, the oil runs straight back out.
 3. Screw the fill adapter into the drain hole and pump in about **5–5.5 L**. I used the [bottle trick](#filling-without-a-pump-the-bottle-trick) below instead of a pump.
-4. The car must be **level** (all four corners at the same height). Front ramps alone will give you the wrong level.
+4. The car must be **level**: either on stands with all four corners at the same height, or back on flat ground (see [Getting the car up](#getting-the-car-up)). With the front up on ramps you'll set the wrong level.
 5. Set the level:
 
 ```mermaid
