@@ -40,7 +40,7 @@ Every option starts with the same job: drain the gearbox and remove the mechatro
 
 | Option | Rough cost | What's involved | Good if |
 | --- | --- | --- | --- |
-| **A. Replace the sensors yourself** (what I did) | Sensors from about A$110–410 a pair, depending on brand | Split the control unit off the mechatronic and swap the sensors on its board | You're comfortable with fine soldering |
+| **A. Replace the sensors yourself** (what I did) | Sensors from about A$110–410 a pair, depending on brand. My LuK pair was A$279 plus A$19.99 shipping | Split the control unit off the mechatronic and swap the sensors on its board | You're comfortable with fine soldering |
 | **B. Send the control unit away** | About A$615 at [EV Clinic](https://evclinic.eu/product/dq381-dq500-tcu-repair/), plus postage to Europe and back; [ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm) also does it | Remove it and post it; they replace and test the sensors | You don't want to solder. Your original software and coding stay |
 | **C. Dealer: new mechatronic** | By far the most expensive | VW's official fix ([Audi TSB 2058504/1](https://static.nhtsa.gov/odi/tsbs/2020/MC-10171334-0001.pdf)) | You want the by-the-book repair |
 
@@ -52,7 +52,7 @@ Prices are in AUD, converted from euros at about A$1.64 per euro (December 2026)
 
 | | |
 | --- | --- |
-| **Repair** | Option A: replaced the clutch pressure sensors with **LuK** replacement sensors |
+| **Repair** | Option A: replaced **both** clutch pressure sensors with a **LuK TFPS0000375** pair |
 | **Replaced** | Oil filter **and its O-ring**; washers on **both** drain plugs |
 | **Reused** | Both drain plugs, all bolts and screws, the mechatronic cover and its gasket |
 | **Oil** | Just under **5.5 L** to refill |
@@ -69,7 +69,7 @@ Check part numbers against your VIN with a VW parts counter. VW supersedes them 
 
 | Part | Part number | What VW specifies | What I did |
 | --- | --- | --- | --- |
-| Clutch pressure sensors | Bosch originals are listed as SMP132-532; aftermarket kits are sold for "DQ380 / DQ381 / DQ500" | Replace as a pair | **LuK** replacement sensors |
+| Clutch pressure sensors | **LuK TFPS0000375** (pair), listed against VW 0DE927711A / 0DE927711B. Bosch originals are listed as SMP132-532 | Replace as a pair | **LuK TFPS0000375 pair** from LRI Autoparts: A$279 plus A$19.99 shipping |
 | Sensor seals | Come with the sensors | New | New |
 | DSG fluid | G 055 529 A2 (or an equivalent that meets the spec) | – | Penrite DCT fluid from DIY Motorsport's DQ500 service kit. Just under 5.5 L |
 | **Oil filter** | 0BH 325 183 B | New | **Replaced** |
