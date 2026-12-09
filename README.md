@@ -40,11 +40,11 @@ Every option starts with the same job: drain the gearbox and remove the mechatro
 
 | Option | Rough cost | What's involved | Good if |
 | --- | --- | --- | --- |
-| **A. Replace the sensors yourself** (what I did) | Sensors from about €70–250 a pair, depending on brand | Split the control unit off the mechatronic and swap the sensors on its board | You're comfortable with fine soldering |
-| **B. Send the control unit away** | About €375 at [EV Clinic](https://evclinic.eu/product/dq381-dq500-tcu-repair/); [ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm) also does it | Remove it and post it; they replace and test the sensors | You don't want to solder. Your original software and coding stay |
+| **A. Replace the sensors yourself** (what I did) | Sensors from about A$110–410 a pair, depending on brand | Split the control unit off the mechatronic and swap the sensors on its board | You're comfortable with fine soldering |
+| **B. Send the control unit away** | About A$615 at [EV Clinic](https://evclinic.eu/product/dq381-dq500-tcu-repair/), plus postage to Europe and back; [ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm) also does it | Remove it and post it; they replace and test the sensors | You don't want to solder. Your original software and coding stay |
 | **C. Dealer: new mechatronic** | By far the most expensive | VW's official fix ([Audi TSB 2058504/1](https://static.nhtsa.gov/odi/tsbs/2020/MC-10171334-0001.pdf)) | You want the by-the-book repair |
 
-Sensor kits only fit control units made by **Bosch**. Check the part number on yours before buying.
+Prices are in AUD, converted from euros at about A$1.64 per euro (December 2026), so check current prices. Sensor kits only fit control units made by **Bosch**. Check the part number on yours before buying.
 
 ---
 
