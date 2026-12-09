@@ -122,6 +122,8 @@ I bought the **DSG Transmission Service Kit (DQ500)** from DIY Motorsport, Penri
 | MIXPOWER 13-piece hex bit socket set | Hex fittings: overflow pipe and main drain plug | A$25.47 |
 | CASOMAN 10-piece triple-square (XZN) bit socket set, M4–M18 | M8 triple-square mechatronic drain plug | A$26.67 |
 
+**Torque wrenches:** I used a **HORUSDY 1/4", 3/8" and 1/2" drive click torque wrench set** with case, from eBay for **A$109.99**. Three wrenches cover everything from the small bench screws to the 45 Nm drain plug. Check the bottom of the 1/4" wrench's range before you start. Many 1/4" click wrenches start around 2.3 Nm, just above the 2 Nm first stage of the contact plate screws. If yours does, use a torque screwdriver for that stage.
+
 ### The scan tool: what it needs to do
 
 Whatever you use, it has to:
