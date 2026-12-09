@@ -132,7 +132,7 @@ I bought the **DSG Transmission Service Kit (DQ500)** from DIY Motorsport, Penri
 | 10 mm socket | 4 mechatronic cover bolts |
 | T30 Torx | 9 mechatronic bolts, 4 control unit screws |
 | T20 Torx | 12 contact plate screws |
-| Torque wrenches, plus a torque screwdriver for the smallest settings | Everything from 2 Nm to 45 Nm |
+| Torque wrenches (1/4", 3/8" and 1/2" drive) | Everything from 2 Nm to 45 Nm |
 | Angle gauge | Most bolts are torque plus a further angle |
 | Fill hose with a DQ500 drain-hole adapter, plus a hand pump **or** the [bottle trick](#filling-without-a-pump-the-bottle-trick). **Not** the Penrite Little Mate | Filling from underneath |
 | Soldering station, high-temp solder, flux, magnifier | Swapping the sensors (option A) |
@@ -148,7 +148,7 @@ I bought the **DSG Transmission Service Kit (DQ500)** from DIY Motorsport, Penri
 | MIXPOWER 13-piece hex bit socket set | Hex fittings: overflow pipe and main drain plug | A$25.47 |
 | CASOMAN 10-piece triple-square (XZN) bit socket set, M4–M18 | M8 triple-square mechatronic drain plug | A$26.67 |
 
-**Torque wrenches:** I used a **HORUSDY 1/4", 3/8" and 1/2" drive click torque wrench set** with case, from eBay for **A$109.99**. The three wrenches cover everything from the small bench screws to the 45 Nm drain plug. Check where your 1/4" wrench's range starts. Many 1/4" click wrenches start around 2.3 Nm, just above the 2 Nm first stage of the contact plate screws. If yours does, use a torque screwdriver for that stage.
+**Torque wrenches:** I used a **HORUSDY 1/4", 3/8" and 1/2" drive click torque wrench set** with case, from eBay for **A$109.99**. The three wrenches covered everything, from the small bench screws to the 45 Nm drain plug. You don't need anything else.
 
 ---
 
