@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="Helvetica, Arial, sans-serif">
+  <title>DQ500 drain and service points</title>
+  <defs>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4B5563"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="798" height="478" rx="14" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="2"/>
+
+  <text x="400" y="36" text-anchor="middle" font-size="21" font-weight="bold" fill="#111827">Where to drain and fill</text>
+  <text x="400" y="58" text-anchor="middle" font-size="13" fill="#4B5563">Gearbox schematic, not to scale. Numbers are the order you open them.</text>
+
+  <!-- gearbox body -->
+  <path d="M250,140 Q250,110 280,110 H470 Q500,110 503,140 L510,350 Q510,380 480,380 H280 Q245,380 242,345 Z" fill="#E5E7EB" stroke="#6B7280" stroke-width="3"/>
+  <text x="376" y="238" text-anchor="middle" font-size="15" font-weight="bold" fill="#6B7280">DQ500 / 0DL</text>
+  <text x="376" y="257" text-anchor="middle" font-size="13" fill="#6B7280">gearbox</text>
+
+  <!-- oil filter housing (top) -->
+  <rect x="320" y="82" width="50" height="28" fill="#9CA3AF" stroke="#4B5563" stroke-width="2"/>
+  <ellipse cx="345" cy="82" rx="25" ry="6" fill="#D1D5DB" stroke="#4B5563" stroke-width="2"/>
+  <circle cx="388" cy="84" r="11" fill="#1D4ED8"/><text x="388" y="89" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">4</text>
+
+  <!-- mechatronic cover (side) -->
+  <rect x="506" y="150" width="40" height="170" rx="4" fill="#D1D5DB" stroke="#4B5563" stroke-width="2"/>
+  <circle cx="514" cy="160" r="4" fill="#4B5563"/><circle cx="538" cy="160" r="4" fill="#4B5563"/>
+  <circle cx="514" cy="310" r="4" fill="#4B5563"/><circle cx="538" cy="310" r="4" fill="#4B5563"/>
+  <circle cx="526" cy="196" r="11" fill="#FFFFFF" stroke="#4B5563" stroke-width="2"/>
+  <circle cx="526" cy="196" r="5" fill="#4B5563"/>
+
+  <!-- mechatronic drain plug (side of case) -->
+  <polygon points="527,352 522,360 512,360 507,352 512,344 522,344" fill="#9CA3AF" stroke="#4B5563" stroke-width="2"/>
+  <circle cx="540" cy="372" r="11" fill="#1D4ED8"/><text x="540" y="377" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">3</text>
+
+  <!-- overflow pipe (inside, dashed) -->
+  <rect x="373" y="318" width="14" height="62" fill="none" stroke="#1F1F1F" stroke-width="2" stroke-dasharray="4 3"/>
+  <circle cx="404" cy="318" r="11" fill="#1D4ED8"/><text x="404" y="323" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">2</text>
+
+  <!-- main drain plug (underneath) -->
+  <polygon points="392,392 386,402 374,402 368,392 374,382 386,382" fill="#9CA3AF" stroke="#4B5563" stroke-width="2"/>
+  <circle cx="404" cy="408" r="11" fill="#1D4ED8"/><text x="404" y="413" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">1</text>
+
+  <!-- LEFT LABELS -->
+  <circle cx="34" cy="96" r="11" fill="#1D4ED8"/><text x="34" y="101" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">4</text>
+  <text x="52" y="101" font-size="14" font-weight="bold" fill="#111827">Oil filter housing</text>
+  <text x="52" y="120" font-size="12" fill="#111827">On top, under the airbox</text>
+  <text x="52" y="136" font-size="12" fill="#111827">24 mm · 20 Nm</text>
+  <text x="52" y="152" font-size="12" fill="#111827">New filter and O-ring</text>
+  <line x1="212" y1="96" x2="316" y2="96" stroke="#4B5563" stroke-width="1.5" marker-end="url(#ag)"/>
+
+  <circle cx="34" cy="250" r="11" fill="#1D4ED8"/><text x="34" y="255" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">2</text>
+  <text x="52" y="255" font-size="14" font-weight="bold" fill="#111827">Overflow pipe</text>
+  <text x="52" y="274" font-size="12" fill="#111827">Black standpipe inside the</text>
+  <text x="52" y="290" font-size="12" fill="#111827">main drain hole</text>
+  <text x="52" y="306" font-size="12" fill="#111827">8 mm hex · 3 Nm, all the way in</text>
+  <line x1="236" y1="290" x2="369" y2="338" stroke="#4B5563" stroke-width="1.5" marker-end="url(#ag)"/>
+
+  <circle cx="34" cy="392" r="11" fill="#1D4ED8"/><text x="34" y="397" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">1</text>
+  <text x="52" y="397" font-size="14" font-weight="bold" fill="#111827">Main drain plug</text>
+  <text x="52" y="416" font-size="12" fill="#111827">Underneath · 14 mm hex · 45 Nm</text>
+  <text x="52" y="432" font-size="12" fill="#111827">Also where you fill and set the level</text>
+  <line x1="262" y1="400" x2="364" y2="394" stroke="#4B5563" stroke-width="1.5" marker-end="url(#ag)"/>
+
+  <!-- RIGHT LABELS -->
+  <text x="572" y="160" font-size="14" font-weight="bold" fill="#111827">Mechatronic cover</text>
+  <text x="572" y="179" font-size="12" fill="#111827">4 × 10 mm bolts · 8 Nm + 60°</text>
+  <text x="572" y="195" font-size="12" fill="#111827">The mechatronic is behind it.</text>
+  <text x="572" y="211" font-size="12" fill="#111827">The round main connector</text>
+  <text x="572" y="227" font-size="12" fill="#111827">passes through the cover.</text>
+  <line x1="568" y1="200" x2="541" y2="198" stroke="#4B5563" stroke-width="1.5" marker-end="url(#ag)"/>
+
+  <circle cx="584" cy="330" r="11" fill="#1D4ED8"/><text x="584" y="335" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">3</text>
+  <text x="602" y="335" font-size="14" font-weight="bold" fill="#111827">Mechatronic drain plug</text>
+  <text x="602" y="354" font-size="12" fill="#111827">Side of the case</text>
+  <text x="602" y="370" font-size="12" fill="#111827">M8 triple-square (not Torx)</text>
+  <text x="602" y="386" font-size="12" fill="#111827">10 Nm + 45°</text>
+  <line x1="598" y1="352" x2="531" y2="352" stroke="#4B5563" stroke-width="1.5" marker-end="url(#ag)"/>
+
+  <text x="400" y="462" text-anchor="middle" font-size="13" fill="#4B5563">Positions are approximate: look for these fittings on your gearbox. New washers on both drain plugs.</text>
+</svg>

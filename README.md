@@ -1,11 +1,28 @@
 # VW Tiguan DQ500 (0DL) DSG: fixing the clutch 2 pressure sensor fault (10668 / P1736)
 
-I fixed this fault on my **2017 VW Tiguan 2.0 TSI 4Motion** (7-speed wet-clutch DSG, gearbox code **0DL**) at home. I replaced the clutch pressure sensors on the gearbox control unit, then ran the basic setting with a cheap scan tool. When I started, I couldn't find one place that explained my options, what parts I needed, and where the scan tool menus were. This is the guide I wanted a week ago.
+I fixed this fault on my **2017 VW Tiguan 2.0 TSI 4Motion** (7-speed wet-clutch DSG, gearbox code **0DL**) at home. I replaced the two clutch pressure sensors on the gearbox control unit, refilled the gearbox, and ran the basic setting with a cheap handheld scan tool. It worked, and the car shifts normally again.
+
+When I started, I couldn't find one place that explained my options, what parts I needed, how much oil it takes, or where the scan tool menus were. This is the guide I wanted a week ago.
 
 > [!WARNING]
 > I'm not a mechanic, and this isn't a factory manual. I cross-checked everything against the public sources at the bottom, but not against VW's 0DL repair manual (erWin), which needs a paid login. Torques marked **0GC** come from the closely related DQ381 gearbox. Work on your car at your own risk.
 
-**Contents:** [Is this your problem?](#is-this-your-problem) · [Your options](#your-options) · [What I did](#what-i-did) · [Parts and fluid](#parts-and-fluid) · [Tools and scan tool](#tools-and-scan-tool) · [Torque specs](#torque-specs) · [Step by step](#step-by-step) · [Scan tool steps (Autophix 9610)](#scan-tool-steps-autophix-9610) · [Codes you'll probably see](#codes-youll-probably-see) · [Tips I wish I'd known](#tips-i-wish-id-known) · [Sources](#sources)
+> [!TIP]
+> **Printable torque sheet:** [`dq500-torque-reference.pdf`](dq500-torque-reference.pdf) has every torque, tool size and key spec on one page for the garage.
+
+## Contents
+
+1. [Is this your problem?](#is-this-your-problem)
+2. [Your options](#your-options)
+3. [What I did](#what-i-did)
+4. [Parts and fluid](#parts-and-fluid)
+5. [Tools](#tools)
+6. [Scan tool](#scan-tool)
+7. [Torque specs](#torque-specs)
+8. [Step by step](#step-by-step)
+9. [Codes you'll probably see](#codes-youll-probably-see)
+10. [Tips I wish I'd known](#tips-i-wish-id-known)
+11. [Sources](#sources)
 
 ---
 
@@ -16,19 +33,25 @@ You're probably in the right place if:
 - The gearbox has gone into limp mode, or only some gears work (odd or even)
 - The transmission module shows **10668 [P1736 / P173600] "Position sensor for clutch 2, electrical error"** (or 10666 / P1735 for clutch 1)
 
-**"Position sensor" really means pressure sensor.** The DQ500 has no physical clutch position sensor. The gearbox control unit (TCU) works out each clutch's position from two pressure sensors soldered onto its circuit board, one per clutch ([ecu.eu](https://ecu.eu/pressure-displacement-sensor-dq381500-312.htm)). When one drifts, you get this code.
+**"Position sensor" really means pressure sensor.** The DQ500 has no physical clutch position sensor. The gearbox control unit (TCU) works out each clutch's position from two pressure sensors soldered onto its circuit board, one per clutch ([ecu.eu](https://ecu.eu/pressure-displacement-sensor-dq381500-312.htm)). When one starts to drift, you get this code.
 
 ### Check it before you take anything apart
 
-With a scan tool: ignition **on**, engine **off**, selector in **P**. Open the transmission live data and find **Pressure of clutch 1 actual value** and **Pressure of clutch 2 actual value**. Nothing is pressurised, so both should read about zero.
+You need a scan tool that can show transmission live data (see [Scan tool](#scan-tool)).
+
+1. Ignition **on**, engine **off**, selector in **P**.
+2. Open the transmission live data.
+3. Find **Pressure of clutch 1 actual value** and **Pressure of clutch 2 actual value**.
+
+With the engine off, nothing is pressurised, so both should read about zero.
 
 | Reading at rest | What it means |
 | --- | --- |
-| About 0.00 bar on both | Sensors are fine, look elsewhere |
-| Either one off by **±0.20 bar** or more | Sensor drifting: this guide applies |
+| About 0.00 bar on both | Sensors are fine. Look elsewhere |
+| Either one off by **±0.20 bar** or more | Sensor drifting. This guide applies |
 | Either at **−0.3 bar** or lower | Clear sensor failure |
 
-Thresholds from [ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm) and [Langwieser](https://www.langwieser-performance.com/products/set-of-hydraulic-pressure-sensor-for-7-speed-dsg-gearbox-dq381-dq500-0cg-0bh-0bt-0dl-0dv). This is what mine read **after** the repair:
+Thresholds from [ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm) and [Langwieser](https://www.langwieser-performance.com/products/set-of-hydraulic-pressure-sensor-for-7-speed-dsg-gearbox-dq381-dq500-0cg-0bh-0bt-0dl-0dv). This is what mine read **after** the repair, with the new sensors in:
 
 <img src="images/01-clutch-pressure-at-rest.jpg" alt="Autophix 9610 Datastream: Pressure of clutch 2 actual value −0.03 bar, clutch 1 actual value −0.01 bar, specified values 0, engine speed 0" width="420">
 
@@ -36,15 +59,15 @@ Thresholds from [ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-informa
 
 ## Your options
 
-Every option starts with the same job: drain the gearbox and remove the mechatronic unit (the gearbox's hydraulic block and control unit, under a cover on the side of the box). They differ in what you do with the control unit once it's out.
+Every option starts with the same job: drain the gearbox and remove the **mechatronic unit**. That's the gearbox's brain and hydraulics in one block, behind a cover on the side of the gearbox. The options differ in what you do with its control unit once it's out.
 
 | Option | Rough cost | What's involved | Good if |
 | --- | --- | --- | --- |
-| **A. Replace the sensors yourself** (what I did) | Sensors from about A$110–410 a pair, depending on brand. My LuK pair was A$279 plus A$19.99 shipping | Split the control unit off the mechatronic and swap the sensors on its board | You're comfortable with fine soldering |
-| **B. Send the control unit away** | About A$615 at [EV Clinic](https://evclinic.eu/product/dq381-dq500-tcu-repair/), plus postage to Europe and back; [ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm) also does it | Remove it and post it; they replace and test the sensors | You don't want to solder. Your original software and coding stay |
-| **C. Dealer: new mechatronic** | By far the most expensive | VW's official fix ([Audi TSB 2058504/1](https://static.nhtsa.gov/odi/tsbs/2020/MC-10171334-0001.pdf)) | You want the by-the-book repair |
+| **A. Replace the sensors yourself** (what I did) | Sensors about A$110–410 a pair, depending on brand. My LuK pair was A$279 plus A$19.99 shipping | Split the control unit off the mechatronic and solder new sensors onto its board | You're comfortable with fine soldering |
+| **B. Send the control unit away** | About A$615 at [EV Clinic](https://evclinic.eu/product/dq381-dq500-tcu-repair/), plus postage to Europe and back. [ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm) also does it | Remove it, post it, refit it when it comes back | You don't want to solder. Your original software and coding stay |
+| **C. Dealer: new mechatronic** | By far the most expensive. We were quoted **A$4,250** for a full replacement | VW's official fix ([Audi TSB 2058504/1](https://static.nhtsa.gov/odi/tsbs/2020/MC-10171334-0001.pdf)) | You want the by-the-book repair |
 
-Prices are in AUD, converted from euros at about A$1.64 per euro (December 2026), so check current prices. Sensor kits only fit control units made by **Bosch**. Check the part number on yours before buying.
+Prices are in AUD. Euro prices are converted at about A$1.64 per euro (December 2026), so check current prices. Sensor kits only fit control units made by **Bosch**. Check the part number on yours before buying.
 
 ---
 
@@ -56,7 +79,9 @@ Prices are in AUD, converted from euros at about A$1.64 per euro (December 2026)
 | **Replaced** | Oil filter **and its O-ring**; washers on **both** drain plugs |
 | **Reused** | Both drain plugs, all bolts and screws, the mechatronic cover and its gasket |
 | **Oil** | Just under **5.5 L** to refill |
-| **Scan tool** | Autophix 9610, a cheap handheld. It read live data and fault codes and ran the basic setting |
+| **Lifting** | Trolley jack and 4 jack stands for the work; car back on flat ground to set the oil level |
+| **Scan tool** | Autophix 9610, a cheap handheld. It read live data and fault codes, and ran the basic setting |
+| **Spent** | Parts about **A$549** (sensors A$298.99 and oil kit A$250, both with shipping). Tools about **A$188** (three bit socket sets and a torque wrench set). Plus the scan tool. We'd been quoted **A$4,250** for a full replacement |
 | **Result** | Basic setting completed, adaptation drive done, shifting normal, no fault codes |
 
 VW calls for new bolts, screws and a new cover and gasket (see [Parts and fluid](#parts-and-fluid)). I reused mine and had no leaks after the first drives. New parts are the by-the-book choice.
@@ -75,28 +100,28 @@ Check part numbers against your VIN with a VW parts counter. VW supersedes them 
 | **Oil filter** | 0BH 325 183 B | New | **Replaced** |
 | **Oil filter O-ring** | N 910 845 01 (0GC number) | New | **Replaced** |
 | Main drain plug washer | N 043 809 2 (0GC number) | New | Replaced |
-| Mechatronic drain plug washer | N 013 813 2: 12 × 17 × 1.5 mm, M12 × 1.5 plug (0GC numbers) | New | Replaced |
+| Mechatronic drain plug washer | N 013 813 2: 12 × 17 × 1.5 mm, for an M12 × 1.5 plug (0GC numbers) | New | Replaced |
 | Drain plugs | – | Reuse is normal | Reused |
 | Mechatronic cover with gasket | 0GC 325 201 H (later K / L) | New | Reused |
 | Mechatronic bolts (9) | N 105 540 02 | New (torque + angle) | Reused |
 | Cover bolts (4) | Check ETKA | New (torque + angle) | Reused |
 | Contact plate screws (12) | Check ETKA | New | Reused |
 
-**Don't skip the oil filter O-ring.** A lot of videos change the filter cartridge and never mention the O-ring on the housing. Replace both.
+**Don't skip the oil filter O-ring.** A lot of videos change the filter cartridge and never mention the O-ring on its housing. Replace both.
 
 **Drain plug washer in Australia:** the Tridon **TSW011** (copper, M12 × 1.5) is an off-the-shelf option for the mechatronic drain plug. Hold it against your old washer in the shop to check the size.
 
 ### How much oil
 
-My refill took **just under 5.5 L**. That matches the published **service fill of 5.5 L** for the 0DL. The factory (dry) fill is **6.9–7.1 L** ([Olyslager data via Den Hartog](https://www.denhartogbv.com/productadvies/volkswagen-tiguan-tiguan-2-0-tsi-169-kw-4motion-pf-2017-tm-2020/)). The overflow sets the final level, not the amount you pour in. Buy 6–7 L so you don't run short mid-fill. If you have to drain and refill again (I did, see [Tips](#tips-i-wish-id-known)), you'll need another full fill.
+My refill took **just under 5.5 L**. That matches the published **service fill of 5.5 L** for the 0DL. The factory (dry) fill is **6.9–7.1 L** ([Olyslager data via Den Hartog](https://www.denhartogbv.com/productadvies/volkswagen-tiguan-tiguan-2-0-tsi-169-kw-4motion-pf-2017-tm-2020/)).
+
+You don't need to measure exactly: the overflow pipe sets the final level (see [step 8](#8-set-the-oil-level)). Buy 6–7 L so you don't run short. If you have to drain and refill again (I did, see [Tips](#tips-i-wish-id-known)), you'll need another full fill.
 
 I bought the **DSG Transmission Service Kit (DQ500)** from DIY Motorsport, Penrite Plus option, for **A$225 plus A$25 shipping**. The listing said 7 L, but mine arrived with 6 L. That's enough for one refill, but not if you have to redo it.
 
 ---
 
-## Tools and scan tool
-
-### Hand tools
+## Tools
 
 | Tool | For |
 | --- | --- |
@@ -107,11 +132,11 @@ I bought the **DSG Transmission Service Kit (DQ500)** from DIY Motorsport, Penri
 | 10 mm socket | 4 mechatronic cover bolts |
 | T30 Torx | 9 mechatronic bolts, 4 control unit screws |
 | T20 Torx | 12 contact plate screws |
-| Torque screwdriver (1–10 Nm) | The small bench torques |
-| Torque wrench and angle gauge | Most bolts are torque plus angle |
+| Torque wrenches, plus a torque screwdriver for the smallest settings | Everything from 2 Nm to 45 Nm |
+| Angle gauge | Most bolts are torque plus a further angle |
 | Fill hose with a DQ500 drain-hole adapter, plus a hand pump **or** the [bottle trick](#filling-without-a-pump-the-bottle-trick). **Not** the Penrite Little Mate | Filling from underneath |
 | Soldering station, high-temp solder, flux, magnifier | Swapping the sensors (option A) |
-| Trolley jack and **4 jack stands** (what I used), or 2 front ramps | Room underneath. See [Getting the car up](#getting-the-car-up) |
+| Trolley jack and **4 jack stands** (what I used), or 2 front ramps | Room underneath. See [Getting the car up](#before-you-start-getting-the-car-up) |
 | Battery charger or maintainer | Keeps the voltage up for the scan tool work |
 | Something padded to rest the mechatronic on | The sensors face down and mustn't take any weight |
 
@@ -123,30 +148,35 @@ I bought the **DSG Transmission Service Kit (DQ500)** from DIY Motorsport, Penri
 | MIXPOWER 13-piece hex bit socket set | Hex fittings: overflow pipe and main drain plug | A$25.47 |
 | CASOMAN 10-piece triple-square (XZN) bit socket set, M4–M18 | M8 triple-square mechatronic drain plug | A$26.67 |
 
-**Torque wrenches:** I used a **HORUSDY 1/4", 3/8" and 1/2" drive click torque wrench set** with case, from eBay for **A$109.99**. Three wrenches cover everything from the small bench screws to the 45 Nm drain plug. Check the bottom of the 1/4" wrench's range before you start. Many 1/4" click wrenches start around 2.3 Nm, just above the 2 Nm first stage of the contact plate screws. If yours does, use a torque screwdriver for that stage.
+**Torque wrenches:** I used a **HORUSDY 1/4", 3/8" and 1/2" drive click torque wrench set** with case, from eBay for **A$109.99**. The three wrenches cover everything from the small bench screws to the 45 Nm drain plug. Check where your 1/4" wrench's range starts. Many 1/4" click wrenches start around 2.3 Nm, just above the 2 Nm first stage of the contact plate screws. If yours does, use a torque screwdriver for that stage.
 
-### The scan tool: what it needs to do
+---
 
-Whatever you use, it has to:
+## Scan tool
 
-1. **Read live data** from the transmission module (the clutch pressure values above, plus transmission oil temperature for the fill)
+Whatever you use, it has to do three things:
+
+1. **Read live data** from the transmission: the clutch pressure values, and the transmission oil temperature for setting the oil level
 2. **Read and clear fault codes**
-3. **Run the transmission basic setting.** This one rules out most cheap readers
+3. **Run the transmission basic setting.** This one rules out most cheap code readers
 
 | Tool | Notes |
 | --- | --- |
-| **Autophix 9610** (what I used) | Cheap handheld. Did all three. Menus are [below](#scan-tool-steps-autophix-9610) |
+| **Autophix 9610** (what I used) | Cheap handheld. Did all three. Screens are in [step 7](#7-check-the-new-sensors-and-clear-codes) and [step 9](#9-run-the-basic-setting) |
 | VCDS (Ross-Tech) | Well documented, but only works with a Ross-Tech cable (HEX-V2 / HEX-NET) |
 | OBDeleven | Live data on the free plan; **basic settings need a PRO or ULTIMATE plan** |
 | 034SPI app | Read my codes, but I found no sign it can run the basic setting |
 
-**About the Autophix:** the most frustrating part of this job was finding no information online for my specific tool. Almost every guide assumes VCDS or OBDeleven, and nobody seems to have written about this cheap scanner, so I couldn't tell beforehand whether it could do the basic setting. It can. The exact screens I used are below.
+**About the Autophix:** the most frustrating part of this job was finding no information online for my specific tool. Almost every guide assumes VCDS or OBDeleven, and nobody seems to have written about this cheap scanner, so I couldn't tell beforehand whether it could do the basic setting. It can, and the exact screens I used are below.
 
 ---
 
 ## Torque specs
 
-Every bolt in the job, in the order you'll tighten them on the way back together. Where there are two stages, take **every** bolt in the group to stage 1 before starting stage 2. "+30°" means turn a further 30° after reaching the torque, so use an angle gauge.
+Every bolt in the job, in the order you'll tighten them on the way back together. The same table is in the [printable PDF](dq500-torque-reference.pdf).
+
+- **Two stages:** take **every** bolt in the group to stage 1 before starting stage 2.
+- **"+30°":** after reaching the torque, turn a further 30°. Use an angle gauge.
 
 | # | Fastener | Qty | Tool | Torque | Order | Source |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -157,38 +187,46 @@ Every bolt in the job, in the order you'll tighten them on the way back together
 | 5 | Mechatronic cover (pan) | 4 | 10 mm | **8 Nm + 60°** | Diagonally, in stages | 0GC, [ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm) |
 | 6 | Mechatronic drain plug (side of the case) | 1 | M8 triple-square | **10 Nm + 45°** (what I used, no leaks). An older DQ500 forum post says 20 Nm | – | 0GC, [ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm); [Q3 OC](https://www.q3ownersclub.co.uk/threads/some-useful-info-to-service-the-dq500-transverse-mount-gearbox.6111/) |
 | 7 | Oil filter housing (top of the gearbox) | 1 | 24 mm | **20 Nm**. It's plastic, so don't overdo it | – | [STR](https://strperformance.com/en/dsg-box-drain-pack/12808-dsg-gearbox-oil-change-kit-for-dq500-dq400-and-dq400e-6-and-7-speed-models-oil-filter-seals-100-genuine-vw-audi-part.html) |
-| 8 | Overflow pipe (inside the main drain hole) | 1 | 8 mm hex | **Hand-tight**, no more than 3 Nm | Before you start filling | [Unitronic](https://www.getunitronic.com/hardware/images/UH013-DR2/installations/UH013DR2_UNITRONIC_DQ501_TCU_INSTALLATION_GUIDE_REV0001.pdf), [ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm) |
-| 9 | Main drain plug | 1 | 14 mm hex | **45 Nm** | After the level is set | DQ500 and 0GC, [Q3 OC](https://www.q3ownersclub.co.uk/threads/some-useful-info-to-service-the-dq500-transverse-mount-gearbox.6111/), [ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm) |
+| 8 | Overflow pipe (black standpipe inside the main drain hole) | 1 | 8 mm hex | Screwed in **until it stops**, **3 Nm** (what I used) | Before you start filling | 0GC, [ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm) |
+| 9 | Main drain plug | 1 | 14 mm hex | **45 Nm** | After the oil level is set | DQ500 and 0GC, [Q3 OC](https://www.q3ownersclub.co.uk/threads/some-useful-info-to-service-the-dq500-transverse-mount-gearbox.6111/), [ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm) |
 
 **DQ500** = published for this gearbox. **0GC** = published for the closely related DQ381, which uses the same control unit and layout; confirm in VW's 0DL manual if you can.
 
-The belly pan, airbox and any trim you removed for access aren't torque-critical. Just do them up snug.
+**Bolt numbering pictures.** The numbered positions are only published as pictures. Have these open at the bench: [control unit screws](https://cdn1.ecu.de/im/1/6/r/cms/mechatronik_zerlegen_und_komplettieren_12_.jpg) · [contact plate](https://cdn1.ecu.de/im/1/6/r/cms/mechatronik_zerlegen_und_komplettieren_15_.jpg) · [mechatronic bolts](https://cdn1.ecu.de/im/1/6/r/cms/mechatronik_einbauen.jpg) · [cover bolts](https://cdn1.ecu.de/im/1/6/r/cms/mechatronikoelwanne_aus-_und_einbauen_oben_rechts_.jpg). The [Actronics PDF](https://cdn.actronics.nl/media/attachment/instructions_dq500_uk.pdf) has the same pictures (Steps 12 and 15).
 
-The bolt numbering is only published as pictures. Have these open at the bench: [control unit screws](https://cdn1.ecu.de/im/1/6/r/cms/mechatronik_zerlegen_und_komplettieren_12_.jpg) · [contact plate](https://cdn1.ecu.de/im/1/6/r/cms/mechatronik_zerlegen_und_komplettieren_15_.jpg) · [mechatronic bolts](https://cdn1.ecu.de/im/1/6/r/cms/mechatronik_einbauen.jpg) · [cover bolts](https://cdn1.ecu.de/im/1/6/r/cms/mechatronikoelwanne_aus-_und_einbauen_oben_rechts_.jpg). The [Actronics PDF](https://cdn.actronics.nl/media/attachment/instructions_dq500_uk.pdf) has the same pictures (Steps 12 and 15).
-
-**No sealant anywhere.** The cover seals with its own gasket, and the connector O-ring just gets a wipe of DSG fluid.
+**No sealant anywhere.** The cover seals with its own gasket, and the connector O-ring just gets a wipe of DSG fluid. The belly pan, airbox and other trim aren't torque-critical. Just do them up snug.
 
 ---
 
 ## Step by step
 
+The job splits into two halves: spanner work with the car up, then scan tool work with the car back on the ground.
+
 ```mermaid
-flowchart LR
-    A[Check rest<br/>pressures] --> B[Drain] --> C[Remove<br/>mechatronic] --> D[Swap sensors<br/>on the bench] --> E[Refit] --> F[Refill &<br/>set level] --> G[Basic<br/>setting] --> H[Adaptation<br/>drive]
+flowchart TB
+    subgraph W["With the car up: spanner work"]
+        direction LR
+        A["1. Drain"] --> B["2. Remove<br/>mechatronic"] --> C["3. Split off the<br/>control unit"] --> D["4. Replace<br/>sensors"] --> E["5. Put it back<br/>together"] --> F["6. Fill"]
+    end
+    subgraph S["On the ground: scan tool work"]
+        direction LR
+        G["7. Check sensors,<br/>clear codes"] --> H["8. Set the<br/>oil level"] --> I["9. Basic<br/>setting"] --> J["10. Adaptation<br/>drive"]
+    end
+    W --> S
 ```
 
-### Getting the car up
+### Before you start: getting the car up
 
-You need room underneath to drop the mechatronic, and the car has to be **level** when you set the oil level at the end. I wasn't sure at first whether I even needed to lift it.
+You need room underneath to drop the mechatronic out, and the car has to be **level** when you set the oil level. I wasn't sure at first whether I even needed to lift it.
 
-**What I did:** a trolley jack and **4 jack stands** for the drain, the mechatronic work and the first fill. Then I **lowered the car onto flat ground** to run the engine and set the final oil level. I didn't want to start the car and run through the gears while it was sitting on stands.
+**What I did:** a trolley jack and **4 jack stands** for the drain, the mechatronic work and the fill. Then I **lowered the car onto flat ground** to run the engine and set the oil level. I didn't want to start the car and run through the gears while it was sitting on stands.
 
 **A cheaper way that should work (I haven't tried the ramps part):**
 
-1. Instead of stands, drive the front onto **2 ramps** for the drain, the mechatronic work and the first fill. Chock the rear wheels, and put stands under the front jacking points as a backup before you go under.
+1. Instead of stands, drive the front onto **2 ramps** for the drain, the mechatronic work and the fill. Chock the rear wheels, and put stands under the front jacking points as a backup before you go under.
 2. Pump in about 5.5 L. A little over is fine. Refit the main drain plug.
 3. Get the car off the ramps onto **flat, level ground**. Rolling it back off in **N** with your foot on the brake is better than driving it, because driving before the oil level and basic setting are done can log clutch codes. They clear after the basic setting anyway.
-4. Set the level on the ground, the same way I did, as in [step 6](#6-refill-and-set-the-oil-level): engine idling, gears cycled, and at 35–45 °C reach under and open the drain plug. Because you started slightly over, extra oil just runs out until it drips. You shouldn't need to pump more in while lying under the car.
+4. Set the level on the ground, the same way I did, as in [step 8](#8-set-the-oil-level). Because you started slightly over, extra oil just runs out until it drips. You shouldn't need to pump more in while lying under the car.
 
 Leave the belly pan off until the level is set. Clearance on the ground is tight, but you only need an arm, a hex key and a shallow tray under the drain plug.
 
@@ -196,13 +234,17 @@ Leave the belly pan off until the level is set. Clearance on the ground is tight
 
 Work with the gearbox at room temperature. A hot or cold box can make the mechatronic stick on its locating pins.
 
-1. Car in **P**, parking brake on. Clean the outside of the gearbox around the cover and connector before opening anything.
+There are four places to open. This is roughly where they are:
+
+<img src="images/diagram-service-points.svg" alt="Schematic of the DQ500 gearbox showing the four drain and service points in order: 1 main drain plug underneath (14 mm hex), 2 overflow pipe inside it (8 mm hex), 3 mechatronic drain plug on the side (M8 triple-square), 4 oil filter housing on top (24 mm)" width="720">
+
+1. Car in **P**, parking brake on. Clean the outside of the gearbox around the cover and connector before opening anything, so no dirt falls in.
 2. Remove the belly pan and anything in front of the mechatronic cover. On top, remove the airbox to reach the oil filter housing.
 3. Drain in this order:
-   1. Main drain plug, underneath (14 mm hex)
-   2. The **overflow pipe** screwed inside that hole (8 mm hex). Most of the oil only comes out once it's removed
-   3. Mechatronic drain plug on the side of the case (M8 triple-square)
-   4. Oil filter housing on top (24 mm). Pull out the old filter
+   1. **Main drain plug**, underneath (14 mm hex). Only a little comes out at first.
+   2. The **overflow pipe** screwed in the middle of that hole (8 mm hex). This black plastic standpipe holds the oil back up to its own height, so most of the oil only comes out once it's removed.
+   3. **Mechatronic drain plug** on the side of the case (M8 triple-square). This empties the chamber the mechatronic sits in.
+   4. **Oil filter housing** on top (24 mm). Pull out the old filter.
 4. Let it drain 5 minutes or so.
 
 ### 2. Remove the mechatronic
@@ -213,32 +255,16 @@ Work with the gearbox at room temperature. A hot or cold box can make the mechat
 4. Undo the 9 mechatronic bolts (T30) diagonally. Have someone hold the unit before the last one comes out.
 5. Ease it straight off its pins, take a photo of which way round it goes, and cover the hole in the gearbox.
 
-### 3. Split the control unit off (on the bench)
+### 3. Split off the control unit (on the bench)
 
-The mechatronic is three layers: a contact plate, the hydraulic block, and the control unit with the sensors.
+The mechatronic is three layers stacked together. The two clutch pressure sensors you're replacing are on the circuit board of the control unit, the bottom layer when the contact plate faces up. They seal against the hydraulic block, which is why they come with new seals.
 
-```mermaid
-flowchart TB
-    subgraph S1["Contact plate facing UP (steps 1–3)"]
-        direction TB
-        P1["Contact plate · 12 × T20"]
-        B1["Hydraulic block"]
-        T1["Control unit · sensors face DOWN<br/>rest it on padding"]
-        P1 --- B1 --- T1
-    end
-    subgraph S2["Turned over, control unit facing UP (step 4)"]
-        direction TB
-        T2["Control unit · 4 × T30<br/>1 & 4 short, 2 & 3 long"]
-        B2["Hydraulic block"]
-        T2 --- B2
-    end
-    S1 -- flip --> S2
-```
+<img src="images/diagram-mechatronic-layers.svg" alt="Exploded view of the mechatronic unit with the contact plate facing up: contact plate on top (12 T20 screws), hydraulic block in the middle, control unit at the bottom (4 T30 screws: 1 and 4 short, 2 and 3 long). The two clutch pressure sensors sit on the control unit's board and seal against the hydraulic block." width="720">
 
 1. Rest the unit **contact plate up** on padding. The sensors underneath must not take any weight.
 2. Undo the 12 contact plate screws. Lift the **front** of the plate evenly with your thumbs, **no more than about 10 mm**, then the back, and lift it off.
 3. Fold the connection tab sideways (less than 10°) until it clicks out of the way.
-4. Turn the unit over. Undo the 4 control unit screws (**1 and 4 are short, 2 and 3 are long**, so keep them in order) and lift the control unit straight up.
+4. Turn the unit over so the control unit faces up. Undo its 4 screws (**1 and 4 are short, 2 and 3 are long**, so keep them in order) and lift the control unit straight up.
 
 ### 4. Replace the sensors
 
@@ -250,6 +276,8 @@ flowchart TB
 
 ### 5. Put it back together
 
+Each joint gets a quick check before you close it up:
+
 | Check first | Then |
 | --- | --- |
 | Sensor seals seated, both locating pins in | Control unit onto the block: short screws 6 Nm, then 8 Nm + 30°; long screws 4.5 Nm, then 5 Nm + 25° |
@@ -257,30 +285,18 @@ flowchart TB
 | Hole in the gearbox is clean | Mechatronic onto its pins, 9 bolts: hand-tight, 8 Nm, then +45°. Reconnect the small sensor plug |
 | Sealing face clean and dry, connector O-ring wiped with DSG fluid | Cover on, 4 bolts diagonally: 8 Nm + 60°. Clip the connector back on |
 
-Then refit the mechatronic drain plug with a new washer.
+Then refit the mechatronic drain plug with a new washer: 10 Nm + 45°.
 
-### 6. Refill and set the oil level
+### 6. Fill
 
-The DQ500 is filled from **underneath** through the main drain hole. The overflow pipe sets the level with the engine running.
+The DQ500 is filled from **underneath** through the main drain hole, and the **overflow pipe** sets the level. It's worth understanding how that pipe works before you start:
+
+<img src="images/diagram-overflow-pipe.svg" alt="Cross-section of the bottom of the gearbox: the black overflow pipe stands up inside the main drain hole. When filling, oil is pumped up through the pipe and spills into the gearbox. When setting the level, any oil above the top of the pipe runs back down through it and out of the drain hole." width="720">
 
 1. Fit the **new oil filter and new O-ring** on top.
-2. **Screw the overflow pipe back in, hand-tight.** Without it, the oil runs straight back out.
+2. **Screw the overflow pipe back in all the way, until it stops.** I did it up to **3 Nm** with the 8 mm hex, which is also the published figure for the related 0GC gearbox ([ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm)). It should screw in smoothly by hand most of the way; don't force it. If it's loose or missing, it can't hold the oil at the right height and the level will come out wrong.
 3. Screw the fill adapter into the drain hole and pump in about **5–5.5 L**. I used the [bottle trick](#filling-without-a-pump-the-bottle-trick) below instead of a pump.
-4. The car must be **level**. I lowered it back onto flat ground for this, so I wasn't running the engine and selecting gears on stands (see [Getting the car up](#getting-the-car-up)). With the front up on ramps you'll set the wrong level.
-5. Set the level:
-
-```mermaid
-flowchart TD
-    A["Engine idling, foot on the brake<br/>oil below 45 °C to start"] --> B["Select P, R, N, D for ~10 s each<br/>back to P, leave it idling"]
-    B --> C{"Transmission oil temp<br/>35–45 °C?"}
-    C -- "over 45 °C" --> X["Stop, let it cool, start again"]
-    C -- yes --> D{"Open the adapter:<br/>does oil keep running?"}
-    D -- yes --> E["Let it run down to a drip<br/>fit the plug, new washer, 45 Nm"]
-    D -- "no, or just a dribble" --> F["Add 0.5 L with the engine running"]
-    F --> D
-```
-
-Watch the transmission oil temperature in the scan tool's live data. A little oil dribbles out at first even when the level is low ([VW Elsa, quoted here](https://www.vwwatercooled.com/forum/vw-off-roaders/tiguan-5n-2007-2016/95902-question-about-dgs-oil-level?t=116514)), so wait for a steady flow.
+4. Refit the main drain plug for now. You'll open it again to set the level.
 
 #### Filling without a pump: the bottle trick
 
@@ -299,52 +315,75 @@ What worked instead, for essentially nothing:
 
 Keep it gentle: a plastic bottle can split under full compressor pressure. Use the trigger lightly or turn the regulator right down, and don't seal the air hole tightly, so the gap lets extra pressure escape. Keep the blow gun's tip above the oil so you're not bubbling compressor air through it, and wear eye protection.
 
----
+### 7. Check the new sensors and clear codes
 
-## Scan tool steps (Autophix 9610)
+From here on it's scan tool work. Lower the car onto flat ground and connect a **battery charger**; keep it on for all the remaining steps. Don't drive the car until the basic setting has completed.
 
-Don't drive the car until the basic setting has completed. Keep a **battery charger** connected the whole time.
+On the Autophix 9610, open the **transmission control unit** (VW address 02). The screens inside it are titled *02-Read Fault Codes*, *Datastream* (live data) and *05-Basic Settings*.
 
-Open the **transmission control unit** (VW address 02). The screens I used inside it were **Read Fault Codes**, **Datastream** (live data) and **Basic Settings**. Titles on my tool: *02-Read Fault Codes*, *Datastream*, *05-Basic Settings*.
+1. Ignition **on**, engine **off**, selector in **P**.
+2. In **Datastream**, scroll to the clutch pressure values. They're near the end of the list (items 36–40 of 41 on my car). Both **actual** values should be within a few hundredths of 0 bar, like the [photo above](#check-it-before-you-take-anything-apart). If either is out by 0.20 bar or more, stop and recheck the sensor work.
+3. In **Read Fault Codes**, clear all codes. Seeing codes at this stage is normal (see [Codes you'll probably see](#codes-youll-probably-see)).
 
-**1. Check the new sensors (ignition on, engine off, in P).**
-In **Datastream**, the clutch pressure values are near the end of the list (items 36–40 of 41 on my car). Both actual values should be within a few hundredths of 0 bar. See the photo [above](#check-it-before-you-take-anything-apart).
+### 8. Set the oil level
 
-**2. Clear all fault codes.** Seeing codes at this stage is normal. See [Codes you'll probably see](#codes-youll-probably-see).
+The car must be **level**. Front ramps will give you the wrong level, which is why I did this with the car back on the ground.
 
-**3. Basic Settings: start the engine first.**
-**05-Basic Settings** has two options: **Basic setting of transmission** and **Resetting of all adaptation values**.
+```mermaid
+flowchart TD
+    A["Engine idling, foot on the brake<br/>oil below 45 °C to start"] --> B["Select P, R, N, D for ~10 s each<br/>back to P, leave it idling"]
+    B --> C{"Transmission oil temp<br/>35–45 °C?"}
+    C -- "over 45 °C" --> X["Stop, let it cool, start again"]
+    C -- yes --> D{"Open the drain plug:<br/>does oil keep running?"}
+    D -- yes --> E["Let it run down to a drip<br/>refit the plug, new washer, 45 Nm"]
+    D -- "no, or just a dribble" --> F["Fit the adapter, add 0.5 L<br/>with the engine running"]
+    F --> D
+```
+
+1. Start the engine and let it idle. With your foot on the brake, select **P, R, N and D** for about 10 seconds each, then go back to **P** and leave it idling.
+2. Watch the **transmission oil temperature** in Datastream. Do the check between **35 and 45 °C**. If it goes over 45 °C, stop and let it cool first.
+3. Reach under and remove the main drain plug (the overflow pipe stays in).
+   - **Oil keeps running out:** you're over the level. Let it run down to a drip, then refit the plug with a new washer at **45 Nm**.
+   - **Nothing comes out, or just a dribble:** you're under. Fit the adapter, add about 0.5 L with the engine running, and check again. A little oil dribbles out at first even when the level is low ([VW Elsa, quoted here](https://www.vwwatercooled.com/forum/vw-off-roaders/tiguan-5n-2007-2016/95902-question-about-dgs-oil-level?t=116514)), so wait for a steady flow.
+
+### 9. Run the basic setting
+
+The basic setting teaches the gearbox where its gears and clutches are, now that it has new sensors.
+
+**Start the engine first, then go into the menu.** In **05-Basic Settings** there are two options:
 
 <img src="images/04-basic-settings-menu.jpg" alt="Autophix 05-Basic Settings menu: Basic setting of transmission, Resetting of all adaptation values" width="420">
+
+**Basic setting of transmission** is the one you need.
 
 If you select a function and the conditions aren't met, the Autophix doesn't tell you why. It shows this generic error, even though fault codes still read fine:
 
 <img src="images/05-communication-error.jpg" alt="Autophix: Error in communication with vehicle ECU, check ignition, tester connection and battery" width="420">
 
-For me, that happened when I tried the basic setting with only the ignition on. **Start the engine, then go into the menu.**
+For me, that happened when I tried the basic setting with only the ignition on. Once the engine was running, it went through.
 
-**4. Run "Basic setting of transmission".**
+**While it runs:**
 
 - Engine idling, selector in **P**, electric parking brake **on**
 - **Foot on the brake for the entire run**, no throttle
 - Oil above 15 °C (it will be after setting the level)
-- Don't touch anything until it says it's finished. **Loud clunks and shifting noises are normal**, as it learns each gear against the parking lock
+- Don't touch anything until it says it's finished. **Loud clunks and shifting noises are normal** while it learns each gear against the parking lock
 
-My first run threw two codes and didn't finish cleanly. I cleared them, cycled the ignition, and ran it again, and the second run completed successfully. If yours fails, repeat it. If it keeps failing, let the gearbox cool for a few hours and try again ([ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm)).
+My first run threw two codes and didn't finish cleanly. I cleared them, cycled the ignition, ran it again, and the second run completed successfully. If yours fails, repeat it. If it keeps failing, let the gearbox cool for a few hours and try again ([ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm)).
 
-**5. Save it.** Ignition off, wait at least 10 seconds, ignition on. The control unit only stores what it learned when the ignition goes off. Then clear codes and read again.
+**Save it:** ignition off, wait at least 10 seconds, ignition on. The control unit only stores what it learned when the ignition goes off. Then clear codes and read again.
 
-### Adaptation drive
+### 10. Adaptation drive
 
-The basic setting teaches the gearbox positions while the car stands still. This drive teaches each clutch to engage under load (clutch 1 runs the odd gears and reverse, clutch 2 the even gears).
+The basic setting teaches positions while the car stands still. This drive teaches each clutch to engage under load. Clutch 1 runs the odd gears and reverse; clutch 2 runs the even gears.
 
 1. In **manual mode**, use every gear, **including reverse**, for at least 3 seconds each.
-2. Drive **10 minutes in 5th or 7th** at **1,800–3,000 rpm**.
-3. Drive **10 minutes in 6th** at the same revs.
+2. Drive **10 minutes in 5th or 7th** at **1,800–3,000 rpm** (clutch 1).
+3. Drive **10 minutes in 6th** at the same revs (clutch 2).
 4. Give it full throttle once, briefly.
 5. Back in **D**, drive through all the gears and check the shifts. If they're still rough, repeat the 10-minute runs.
 
-Source: [Actronics DQ500 instructions](https://cdn.actronics.nl/media/attachment/instructions_dq500_uk.pdf).
+Pick a quiet road or highway where you can hold a steady speed. Source: [Actronics DQ500 instructions](https://cdn.actronics.nl/media/attachment/instructions_dq500_uk.pdf).
 
 ---
 
@@ -366,9 +405,10 @@ All of these showed up on my car during the relearn, and none turned out to be a
 ## Tips I wish I'd known
 
 - **Don't use the Penrite Little Mate pump.** My brand-new one put masses of metal flakes into the fresh oil, so I had to drain it and refill with clean oil. Metal in the oil is one of the things that kills these sensors. Either pump some fluid into a clean glass jar first and check it, or skip the pump and use the [compressed-air bottle trick](#filling-without-a-pump-the-bottle-trick).
+- **Screw the overflow pipe in all the way, to 3 Nm.** Mine is black. The workshop info for the related 0GC gearbox describes beige and red pipes with slightly different level checks, but says nothing about a black one. It does list 3 Nm for the pipe and says to screw it in until it stops, so that's what I did, and I set the level with the pipe fully in, as above.
 - **Replace the oil filter O-ring, not just the filter.**
-- **My overflow pipe was black.** The manual for the related 0GC gearbox describes beige and red pipes with different instructions, but nothing covers a black one. I left it screwed in hand-tight and set the level as above.
 - **Start the engine before going into Basic Settings.** Cheap scan tools show a generic communication error when the gearbox refuses a function.
+- **Set the oil level with the car level**, back on its wheels on flat ground.
 - **Keep a battery charger on** for all of the scan tool work.
 - **No sealant**, anywhere.
 - **Expect scary codes** during the relearn. They clear.
@@ -396,4 +436,4 @@ All of these showed up on my car during the relearn, and none turned out to be a
 - [STR Performance: DQ500 fluid and filter kit](https://strperformance.com/en/dsg-box-drain-pack/12808-dsg-gearbox-oil-change-kit-for-dq500-dq400-and-dq400e-6-and-7-speed-models-oil-filter-seals-100-genuine-vw-audi-part.html) · [Tridon TSW011](https://www.supercheapauto.com.au/p/tridon-tridon-oil-drain-plug-washer-pair-tsw011/626603.html)
 - [OBDeleven: Basic settings plans](https://obdeleven.com/features/features-basic-settings) · [Ross-Tech HEX-V2](https://ross-tech.com/vcds/hex-v2.php)
 
-Diagrams are my own schematics. Photos are from my repair.
+Diagrams are my own schematics, not traced from VW artwork, and aren't to scale. Photos are from my repair.
