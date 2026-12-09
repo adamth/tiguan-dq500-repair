@@ -353,7 +353,7 @@ The basic setting teaches the gearbox where its gears and clutches are, now that
 
 <img src="images/04-basic-settings-menu.jpg" alt="Autophix 05-Basic Settings menu: Basic setting of transmission, Resetting of all adaptation values" width="420">
 
-**Basic setting of transmission** is the one you need.
+**Basic setting of transmission** is the one you need. I also ran **Resetting of all adaptation values**, and that's what threw two fault codes on my car (P17D100 and P060700, see [Codes you'll probably see](#codes-youll-probably-see)). I cleared them, and the basic setting itself worked fine.
 
 If you select a function and the conditions aren't met, the Autophix doesn't tell you why. It shows this generic error, even though fault codes still read fine:
 
@@ -368,7 +368,7 @@ For me, that happened when I tried the basic setting with only the ignition on. 
 - Oil above 15 °C (it will be after setting the level)
 - Don't touch anything until it says it's finished. **Loud clunks and shifting noises are normal** while it learns each gear against the parking lock
 
-My first run threw two codes and didn't finish cleanly. I cleared them, cycled the ignition, ran it again, and the second run completed successfully. If yours fails, repeat it. If it keeps failing, let the gearbox cool for a few hours and try again ([ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm)).
+Mine completed without any problems. If yours fails, repeat it. If it keeps failing, let the gearbox cool for a few hours and try again ([ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm)).
 
 **Save it:** ignition off, wait at least 10 seconds, ignition on. The control unit only stores what it learned when the ignition goes off. Then clear codes and read again.
 
@@ -395,7 +395,7 @@ All of these showed up on my car during the relearn, and none turned out to be a
 | P175F00 Basic setting not performed | Before the basic setting | Expected. Doesn't block the basic setting |
 | P176F00 Clutch 2 closes unintentionally (also P175D, P175E, P176E) | First start after the repair | The gearbox's stored clutch values don't match the new sensor yet. Not a faulty part ([ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm)). Clears after the basic setting |
 | U110100 Component protection active | After reconnecting everything | Leftover from the disconnect when you refit your original control unit. Mine cleared and didn't return. If it comes straight back, only a dealer can clear it |
-| P17D100 Clutch 1 pressure upper limit exceeded | During a basic setting that didn't finish | Caused by an interrupted or incomplete basic setting ([ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm)). Clear and run it again |
+| P17D100 Clutch 1 pressure upper limit exceeded | While running *Resetting of all adaptation values* | ecu.eu links this code to an interrupted or incomplete basic setting ([ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm)). Mine cleared, and the basic setting then ran fine |
 | P060700 Control module performance | Same run | Mine was a one-off. **If it keeps coming back** after clearing, recheck your solder joints or talk to a control unit repairer |
 | 10668 / P1736 returns days later | After driving | The sensor or a solder joint isn't right. Recheck the rest pressures |
 
