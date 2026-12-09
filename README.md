@@ -268,7 +268,7 @@ The mechatronic is three layers stacked together. The two clutch pressure sensor
 
 ### 4. Replace the sensors
 
-1. Ground yourself (an ESD strap is ideal) and work on a clean surface.
+1. Work on a clean surface.
 2. Open the sensor cover and photograph how each sensor sits.
 3. Remove the old sensors. Fit the new ones **flat against the board** and solder them with high-temperature solder.
 4. Check every joint under a magnifier. A dull or cracked joint is how this fault comes back.
