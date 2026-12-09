@@ -165,7 +165,7 @@ Whatever you use, it has to do three things:
 | **Autophix 9610** (what I used) | Cheap handheld. Did all three. Screens are in [step 7](#7-check-the-new-sensors-and-clear-codes) and [step 9](#9-run-the-basic-setting) |
 | VCDS (Ross-Tech) | Well documented, but only works with a Ross-Tech cable (HEX-V2 / HEX-NET) |
 | OBDeleven | Live data on the free plan; **basic settings need a PRO or ULTIMATE plan** |
-| 034SPI app | Read my codes, but I found no sign it can run the basic setting |
+| 034Motorsport (034SPI) dongle | **Not useful for this job.** It wouldn't do anything to my car because the car doesn't have a custom tune on it |
 
 **About the Autophix:** the most frustrating part of this job was finding no information online for my specific tool. Almost every guide assumes VCDS or OBDeleven, and nobody seems to have written about this cheap scanner, so I couldn't tell beforehand whether it could do the basic setting. It can, and the exact screens I used are below.
 
