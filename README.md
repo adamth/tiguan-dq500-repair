@@ -274,9 +274,9 @@ The mechatronic is three layers stacked together: the contact plate, the hydraul
 4. Check every joint under a magnifier. A dull or cracked joint is how this fault comes back.
 5. Close the cover and fit the **new sensor seals**.
 
-<img src="images/11-new-sensors-soldered.jpg" alt="Close-up of the two new clutch pressure sensors soldered onto the control unit board, using the leg extenders from the kit" width="420">
+<img src="images/11-new-sensors-soldered.jpg" alt="Close-up of the two new clutch pressure sensors soldered onto the control unit board, with shiny fresh solder on the joints" width="420">
 
-*My two new sensors soldered in, using the leg extenders from the kit.*
+*My two new sensors soldered in. The shiny parts are the fresh solder; the leg extenders are underneath and hard to see.*
 
 ### 5. Put it back together
 
