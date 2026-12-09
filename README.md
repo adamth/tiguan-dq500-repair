@@ -181,14 +181,14 @@ flowchart LR
 
 You need room underneath to drop the mechatronic, and the car has to be **level** when you set the oil level at the end. I wasn't sure at first whether I even needed to lift it.
 
-**What I did:** a trolley jack and **4 jack stands**, with all four corners at the same height. I did everything, including setting the oil level, with the car up.
+**What I did:** a trolley jack and **4 jack stands** for the drain, the mechatronic work and the first fill. Then I **lowered the car onto flat ground** to run the engine and set the final oil level. I didn't want to start the car and run through the gears while it was sitting on stands.
 
-**A cheaper way that should work (I haven't tried it):**
+**A cheaper way that should work (I haven't tried the ramps part):**
 
-1. Drive the front onto **2 ramps** for the drain, the mechatronic work and the first fill. Chock the rear wheels, and put stands under the front jacking points as a backup before you go under.
+1. Instead of stands, drive the front onto **2 ramps** for the drain, the mechatronic work and the first fill. Chock the rear wheels, and put stands under the front jacking points as a backup before you go under.
 2. Pump in about 5.5 L. A little over is fine. Refit the main drain plug.
 3. Get the car off the ramps onto **flat, level ground**. Rolling it back off in **N** with your foot on the brake is better than driving it, because driving before the oil level and basic setting are done can log clutch codes. They clear after the basic setting anyway.
-4. Set the level on the ground as in [step 6](#6-refill-and-set-the-oil-level): engine idling, gears cycled, and at 35–45 °C reach under and open the drain plug. Because you started slightly over, extra oil just runs out until it drips. You shouldn't need to pump more in while lying under the car.
+4. Set the level on the ground, the same way I did, as in [step 6](#6-refill-and-set-the-oil-level): engine idling, gears cycled, and at 35–45 °C reach under and open the drain plug. Because you started slightly over, extra oil just runs out until it drips. You shouldn't need to pump more in while lying under the car.
 
 Leave the belly pan off until the level is set. Clearance on the ground is tight, but you only need an arm, a hex key and a shallow tray under the drain plug.
 
@@ -266,7 +266,7 @@ The DQ500 is filled from **underneath** through the main drain hole. The overflo
 1. Fit the **new oil filter and new O-ring** on top.
 2. **Screw the overflow pipe back in, hand-tight.** Without it, the oil runs straight back out.
 3. Screw the fill adapter into the drain hole and pump in about **5–5.5 L**. I used the [bottle trick](#filling-without-a-pump-the-bottle-trick) below instead of a pump.
-4. The car must be **level**: either on stands with all four corners at the same height, or back on flat ground (see [Getting the car up](#getting-the-car-up)). With the front up on ramps you'll set the wrong level.
+4. The car must be **level**. I lowered it back onto flat ground for this, so I wasn't running the engine and selecting gears on stands (see [Getting the car up](#getting-the-car-up)). With the front up on ramps you'll set the wrong level.
 5. Set the level:
 
 ```mermaid
