@@ -79,7 +79,7 @@ Prices are in AUD. Euro prices are converted at about A$1.64 per euro (December 
 | **Replaced** | Oil filter **and its O-ring**; washers on **both** drain plugs |
 | **Reused** | Both drain plugs, all bolts and screws, the mechatronic cover and its gasket |
 | **Oil** | Just under **5.5 L** to refill |
-| **Lifting** | Trolley jack and 4 jack stands for the work; car back on flat ground to set the oil level |
+| **Lifting** | Trolley jack and 4 jack stands (two pairs of [Stanfred 2000 kg ratchet jack stands](https://www.bunnings.com.au/stanfred-2000kg-ratchet-jack-stand-pair_p1006540) from Bunnings) for the work; car back on flat ground to set the oil level |
 | **Scan tool** | Autophix 9610, a cheap handheld. It read live data and fault codes, and ran the basic setting |
 | **Spent** | Parts about **A$549** (sensors A$298.99 and oil kit A$250, both with shipping). Tools about **A$188** (three bit socket sets and a torque wrench set). Plus the scan tool. We'd been quoted **A$4,250** for a full replacement |
 | **Result** | Basic setting completed, adaptation drive done, shifting normal, no fault codes |
@@ -136,7 +136,7 @@ I bought the **DSG Transmission Service Kit (DQ500)** from DIY Motorsport, Penri
 | Angle gauge | Most bolts are torque plus a further angle |
 | Fill hose with a DQ500 drain-hole adapter, plus a hand pump **or** the [bottle trick](#filling-without-a-pump-the-bottle-trick). **Not** the Penrite Little Mate | Filling from underneath |
 | Soldering station, high-temp solder, flux, magnifier | Swapping the sensors (option A) |
-| Trolley jack and **4 jack stands** (what I used), or 2 front ramps | Room underneath. See [Getting the car up](#before-you-start-getting-the-car-up) |
+| Trolley jack and **4 jack stands** (what I used: two pairs of [Stanfred 2000 kg ratchet jack stands](https://www.bunnings.com.au/stanfred-2000kg-ratchet-jack-stand-pair_p1006540) from Bunnings), or 2 front ramps | Room underneath. See [Getting the car up](#before-you-start-getting-the-car-up) |
 | Something padded to rest the mechatronic on | The sensors face down and mustn't take any weight |
 
 **The bit socket sets I bought.** All from Amazon Australia, about A$25 each, and all did the job well. Between them they cover every Torx, hex and triple-square fitting in this repair:
@@ -201,24 +201,13 @@ Every bolt in the job, in the order you'll tighten them on the way back together
 
 The job splits into two halves: spanner work with the car up, then scan tool work with the car back on the ground.
 
-```mermaid
-flowchart TB
-    subgraph W["With the car up: spanner work"]
-        direction LR
-        A["1. Drain"] --> B["2. Remove<br/>mechatronic"] --> C["3. Split off the<br/>control unit"] --> D["4. Replace<br/>sensors"] --> E["5. Put it back<br/>together"] --> F["6. Fill"]
-    end
-    subgraph S["On the ground: scan tool work"]
-        direction LR
-        G["7. Check sensors,<br/>clear codes"] --> H["8. Set the<br/>oil level"] --> I["9. Basic<br/>setting"] --> J["10. Adaptation<br/>drive"]
-    end
-    W --> S
-```
+<img src="images/diagram-job-overview.svg" alt="The job in ten steps. With the car up (spanner work): 1 drain, 2 remove the mechatronic, 3 split off the control unit, 4 replace the sensors, 5 put it back together, 6 fill about 5.5 L. Back on the ground (scan tool work): 7 check sensors and clear codes, 8 set the oil level, 9 basic setting, 10 adaptation drive. Don't drive the car until the basic setting has finished." width="720">
 
 ### Before you start: getting the car up
 
 You need room underneath to drop the mechatronic out, and the car has to be **level** when you set the oil level. I wasn't sure at first whether I even needed to lift it.
 
-**What I did:** a trolley jack and **4 jack stands** for the drain, the mechatronic work and the fill. Then I **lowered the car onto flat ground** to run the engine and set the oil level. I didn't want to start the car and run through the gears while it was sitting on stands.
+**What I did:** a trolley jack and **4 jack stands** (two pairs of [Stanfred 2000 kg ratchet jack stands](https://www.bunnings.com.au/stanfred-2000kg-ratchet-jack-stand-pair_p1006540)) for the drain, the mechatronic work and the fill. Then I **lowered the car onto flat ground** to run the engine and set the oil level. I didn't want to start the car and run through the gears while it was sitting on stands.
 
 **A cheaper way that should work (I haven't tried the ramps part):**
 
@@ -328,16 +317,7 @@ On the Autophix 9610, open the **transmission control unit** (VW address 02). Th
 
 The car must be **level**. Front ramps will give you the wrong level, which is why I did this with the car back on the ground.
 
-```mermaid
-flowchart TD
-    A["Engine idling, foot on the brake<br/>oil below 45 °C to start"] --> B["Select P, R, N, D for ~10 s each<br/>back to P, leave it idling"]
-    B --> C{"Transmission oil temp<br/>35–45 °C?"}
-    C -- "over 45 °C" --> X["Stop, let it cool, start again"]
-    C -- yes --> D{"Open the drain plug:<br/>does oil keep running?"}
-    D -- yes --> E["Let it run down to a drip<br/>refit the plug, new washer, 45 Nm"]
-    D -- "no, or just a dribble" --> F["Fit the adapter, add 0.5 L<br/>with the engine running"]
-    F --> D
-```
+<img src="images/diagram-oil-level-check.svg" alt="Oil level flowchart: car level, engine idling, foot on the brake, select P R N D for about 10 seconds each then back to P. If the oil temperature is under 35 °C keep idling; over 45 °C stop and let it cool. At 35–45 °C take the drain plug out with the overflow pipe left in. If oil keeps running, let it run down to a drip and refit the plug with a new washer at 45 Nm. If nothing or just a dribble comes out, fit the adapter, add 0.5 L with the engine running and check again." width="720">
 
 1. Start the engine and let it idle. With your foot on the brake, select **P, R, N and D** for about 10 seconds each, then go back to **P** and leave it idling.
 2. Watch the **transmission oil temperature** in Datastream. Do the check between **35 and 45 °C**. If it goes over 45 °C, stop and let it cool first.
