@@ -4,6 +4,8 @@ I fixed this fault on my **2017 VW Tiguan 2.0 TSI 4Motion** (7-speed wet-clutch 
 
 When I started, I couldn't find one place that explained my options, what parts I needed, how much oil it takes, or where the scan tool menus were. This is the guide I wanted a week ago.
 
+**Can you do it yourself?** I think so. If you have garage space, patience and attention to detail, this fix is very achievable.
+
 > [!WARNING]
 > I'm not a mechanic, and this isn't a factory manual. I cross-checked everything against the public sources at the bottom, but not against VW's 0DL repair manual (erWin), which needs a paid login. Torques marked **0GC** come from the closely related DQ381 gearbox. Work on your car at your own risk.
 
@@ -75,7 +77,7 @@ Prices are in AUD. Euro prices are converted at about A$1.64 per euro (December 
 
 | | |
 | --- | --- |
-| **Repair** | Option A: replaced **both** clutch pressure sensors with a **LuK TFPS0000375** pair |
+| **Repair** | Option A: replaced **both** clutch pressure sensors with a **LuK TFPS0000375** pair, which came with leg extenders for soldering |
 | **Replaced** | Oil filter **and its O-ring**; washers on **both** drain plugs |
 | **Reused** | Both drain plugs, all bolts and screws, the mechatronic cover and its gasket |
 | **Oil** | Just under **5.5 L** to refill |
@@ -107,7 +109,13 @@ Check part numbers against your VIN with a VW parts counter. VW supersedes them 
 | Cover bolts (4) | Check ETKA | New (torque + angle) | Reused |
 | Contact plate screws (12) | Check ETKA | New | Reused |
 
+**Get a sensor kit that includes leg extenders.** My LuK sensors came with little leg extenders that made resoldering very easy. It would be difficult without them, so I'd prioritise a replacement kit that includes them. Some kits also include a circuit board, which I think would be a viable option too.
+
 **Don't skip the oil filter O-ring.** A lot of videos change the filter cartridge and never mention the O-ring on its housing. Replace both.
+
+<img src="images/12-old-and-new-oil-filter.jpg" alt="Old DSG oil filter, grey and dirty, next to the new white one" width="420">
+
+*My old filter (left) next to the new one.*
 
 **Drain plug washer in Australia:** the Tridon **TSW011** (copper, M12 × 1.5) is an off-the-shelf option for the mechatronic drain plug. Hold it against your old washer in the shop to check the size.
 
@@ -241,9 +249,17 @@ There are four places to open, in this order. [ecu.eu's workshop page](https://e
 4. Undo the 9 mechatronic bolts (T30) diagonally. Have someone hold the unit before the last one comes out.
 5. Ease it straight off its pins, take a photo of which way round it goes, and cover the hole in the gearbox.
 
+<img src="images/09-mechatronic-cover-off.jpg" alt="Underneath the Tiguan with the mechatronic cover off: the black mechatronic unit is exposed on the side of the gearbox, with the car on jack stands" width="420">
+
+*Cover off, with the mechatronic still in the car (on the jack stands).*
+
 ### 3. Split off the control unit (on the bench)
 
 The mechatronic is three layers stacked together: the contact plate, the hydraulic block and the control unit. The two clutch pressure sensors you're replacing are on the control unit's circuit board. For pictures of each stage of the split, see the [Actronics PDF](https://cdn.actronics.nl/media/attachment/instructions_dq500_uk.pdf) or [ecu.eu's workshop page](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm).
+
+<img src="images/10-mechatronic-on-bench.jpg" alt="The DQ500 mechatronic unit out of the car, resting on flattened cardboard on the workbench" width="420">
+
+*My mechatronic out of the car, on cardboard on the bench.*
 
 1. Rest the unit **contact plate up** on padding. The sensors underneath must not take any weight.
 2. Undo the 12 contact plate screws. Lift the **front** of the plate evenly with your thumbs, **no more than about 10 mm**, then the back, and lift it off.
@@ -254,9 +270,13 @@ The mechatronic is three layers stacked together: the contact plate, the hydraul
 
 1. Work on a clean surface.
 2. Open the sensor cover and photograph how each sensor sits.
-3. Remove the old sensors. Fit the new ones **flat against the board** and solder them with high-temperature solder.
+3. Remove the old sensors. Fit the new ones **flat against the board** and solder them with high-temperature solder. The leg extenders that came with my LuK kit made this very easy (see [Parts and fluid](#parts-and-fluid)).
 4. Check every joint under a magnifier. A dull or cracked joint is how this fault comes back.
 5. Close the cover and fit the **new sensor seals**.
+
+<img src="images/11-new-sensors-soldered.jpg" alt="Close-up of the two new clutch pressure sensors soldered onto the control unit board, using the leg extenders from the kit" width="420">
+
+*My two new sensors soldered in, using the leg extenders from the kit.*
 
 ### 5. Put it back together
 
