@@ -107,7 +107,7 @@ My refill took **just under 5.5 L**. That matches the published **service fill o
 | T20 Torx | 12 contact plate screws |
 | Torque screwdriver (1–10 Nm) | The small bench torques |
 | Torque wrench and angle gauge | Most bolts are torque plus angle |
-| DSG fill pump with a DQ500 adapter | Filling from underneath |
+| Fill hose with a DQ500 drain-hole adapter, plus a hand pump **or** the [bottle trick](#filling-without-a-pump-the-bottle-trick) | Filling from underneath |
 | Soldering station, high-temp solder, flux, magnifier | Swapping the sensors (option A) |
 | Battery charger or maintainer | Keeps the voltage up for the scan tool work |
 | Something padded to rest the mechatronic on | The sensors face down and mustn't take any weight |
@@ -231,7 +231,7 @@ The DQ500 is filled from **underneath** through the main drain hole. The overflo
 
 1. Fit the **new oil filter and new O-ring** on top.
 2. **Screw the overflow pipe back in, hand-tight.** Without it, the oil runs straight back out.
-3. Screw the fill adapter into the drain hole and pump in about **5–5.5 L**.
+3. Screw the fill adapter into the drain hole and pump in about **5–5.5 L**. I used the [bottle trick](#filling-without-a-pump-the-bottle-trick) below instead of a pump.
 4. The car must be **level** (all four corners at the same height). Front ramps alone will give you the wrong level.
 5. Set the level:
 
@@ -247,6 +247,23 @@ flowchart TD
 ```
 
 Watch the transmission oil temperature in the scan tool's live data. A little oil dribbles out at first even when the level is low ([VW Elsa, quoted here](https://www.vwwatercooled.com/forum/vw-off-roaders/tiguan-5n-2007-2016/95902-question-about-dgs-oil-level?t=116514)), so wait for a steady flow.
+
+#### Filling without a pump: the bottle trick
+
+My new hand pump shed masses of metal flakes into the fresh oil. You can see the glitter through the whole pan here, and I had to drain it all and start again:
+
+<img src="images/06-metal-flakes-from-pump.jpg" alt="Drain pan of fresh DSG fluid full of fine glittering metal flakes from a new hand pump" width="420">
+
+What worked instead, for essentially nothing:
+
+1. Drill **two holes** in the lid of one of the oil bottles.
+2. Push the **fill hose** through one hole **all the way to the bottom** of the bottle. The other end goes to the adapter in the gearbox drain hole.
+3. Put an **air compressor blow gun** into the other hole and blow gently. The air pressure on top of the oil pushes it up the hose and into the gearbox.
+4. Swap to the next bottle when it's empty.
+
+<img src="images/07-compressed-air-bottle-fill.jpg" alt="DSG fluid bottle with two holes drilled in the lid: a clear fill hose going to the bottom and a compressor blow gun in the second hole" width="320">
+
+Keep it gentle: a plastic bottle can split under full compressor pressure. Use the trigger lightly or turn the regulator right down, and don't seal the air hole tightly, so the gap lets extra pressure escape. Keep the blow gun's tip above the oil so you're not bubbling compressor air through it, and wear eye protection.
 
 ---
 
@@ -314,7 +331,7 @@ All of these showed up on my car during the relearn, and none turned out to be a
 
 ## Tips I wish I'd known
 
-- **Test a new oil pump before you use it.** My new hand pump put shiny aluminium flakes into the fresh oil, so I had to drain it and refill with clean oil. Metal in the oil is one of the things that kills these sensors. Pump some fluid into a clean glass jar first and check it's clean.
+- **Don't trust a new hand pump.** Mine put masses of metal flakes into the fresh oil, so I had to drain it and refill with clean oil. Metal in the oil is one of the things that kills these sensors. Either pump some fluid into a clean glass jar first and check it, or skip the pump and use the [compressed-air bottle trick](#filling-without-a-pump-the-bottle-trick).
 - **Replace the oil filter O-ring, not just the filter.**
 - **My overflow pipe was black.** The manual for the related 0GC gearbox describes beige and red pipes with different instructions, but nothing covers a black one. I left it screwed in hand-tight and set the level as above.
 - **Start the engine before going into Basic Settings.** Cheap scan tools show a generic communication error when the gearbox refuses a function.
