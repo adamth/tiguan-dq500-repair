@@ -134,7 +134,7 @@ I bought the **DSG Transmission Service Kit (DQ500)** from DIY Motorsport, Penri
 | T20 Torx | 12 contact plate screws |
 | Torque wrenches (1/4", 3/8" and 1/2" drive) | Everything from 2 Nm to 45 Nm |
 | Angle gauge | Most bolts are torque plus a further angle |
-| Fill hose with a DQ500 drain-hole adapter, plus a hand pump **or** the [bottle trick](#filling-without-a-pump-the-bottle-trick). **Not** the Penrite Little Mate | Filling from underneath |
+| Fill hose and a **DQ500 drain-hole fill adapter**. I used the connectors from an A$45 eBay pump kit and filled with the [bottle trick](#filling-without-a-pump-the-bottle-trick). **Avoid any pump with metal parts**, including the Penrite Little Mate | Filling from underneath |
 | Soldering station, high-temp solder, flux, magnifier | Swapping the sensors (option A) |
 | Trolley jack and **4 jack stands** (what I used: two pairs of [Stanfred 2000 kg ratchet jack stands](https://www.bunnings.com.au/stanfred-2000kg-ratchet-jack-stand-pair_p1006540) from Bunnings), or 2 front ramps | Room underneath. See [Getting the car up](#before-you-start-getting-the-car-up) |
 | Something padded to rest the mechatronic on | The sensors face down and mustn't take any weight |
@@ -212,7 +212,7 @@ You need room underneath to drop the mechatronic out, and the car has to be **le
 **A cheaper way that should work (I haven't tried the ramps part):**
 
 1. Instead of stands, drive the front onto **2 ramps** for the drain, the mechatronic work and the fill. Chock the rear wheels, and put stands under the front jacking points as a backup before you go under.
-2. Pump in about 5.5 L. A little over is fine. Refit the main drain plug.
+2. Put in about 5.5 L. A little over is fine. Refit the main drain plug.
 3. Get the car off the ramps onto **flat, level ground**. Rolling it back off in **N** with your foot on the brake is better than driving it, because driving before the oil level and basic setting are done can log clutch codes. They clear after the basic setting anyway.
 4. Set the level on the ground, the same way I did, as in [step 8](#8-set-the-oil-level). Because you started slightly over, extra oil just runs out until it drips. You shouldn't need to pump more in while lying under the car.
 
@@ -222,9 +222,7 @@ Leave the belly pan off until the level is set. Clearance on the ground is tight
 
 Work with the gearbox at room temperature. A hot or cold box can make the mechatronic stick on its locating pins.
 
-There are four places to open. This is roughly where they are:
-
-<img src="images/diagram-service-points.svg" alt="Schematic of the DQ500 gearbox showing the four drain and service points in order: 1 main drain plug underneath (14 mm hex), 2 overflow pipe inside it (8 mm hex), 3 mechatronic drain plug on the side (M8 triple-square), 4 oil filter housing on top (24 mm)" width="720">
+There are four places to open, in this order. [ecu.eu's workshop page](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm) has VW's pictures of the drain plugs and the overflow pipe if you want to see them first.
 
 1. Car in **P**, parking brake on. Clean the outside of the gearbox around the cover and connector before opening anything, so no dirt falls in.
 2. Remove the belly pan and anything in front of the mechatronic cover. On top, remove the airbox to reach the oil filter housing.
@@ -245,9 +243,7 @@ There are four places to open. This is roughly where they are:
 
 ### 3. Split off the control unit (on the bench)
 
-The mechatronic is three layers stacked together. The two clutch pressure sensors you're replacing are on the circuit board of the control unit, the bottom layer when the contact plate faces up. They seal against the hydraulic block, which is why they come with new seals.
-
-<img src="images/diagram-mechatronic-layers.svg" alt="Exploded view of the mechatronic unit with the contact plate facing up: contact plate on top (12 T20 screws), hydraulic block in the middle, control unit at the bottom (4 T30 screws: 1 and 4 short, 2 and 3 long). The two clutch pressure sensors sit on the control unit's board and seal against the hydraulic block." width="720">
+The mechatronic is three layers stacked together: the contact plate, the hydraulic block and the control unit. The two clutch pressure sensors you're replacing are on the control unit's circuit board. For pictures of each stage of the split, see the [Actronics PDF](https://cdn.actronics.nl/media/attachment/instructions_dq500_uk.pdf) or [ecu.eu's workshop page](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm).
 
 1. Rest the unit **contact plate up** on padding. The sensors underneath must not take any weight.
 2. Undo the 12 contact plate screws. Lift the **front** of the plate evenly with your thumbs, **no more than about 10 mm**, then the back, and lift it off.
@@ -277,22 +273,22 @@ Then refit the mechatronic drain plug with a new washer: 10 Nm + 45°.
 
 ### 6. Fill
 
-The DQ500 is filled from **underneath** through the main drain hole, and the **overflow pipe** sets the level. It's worth understanding how that pipe works before you start:
-
-<img src="images/diagram-overflow-pipe.svg" alt="Cross-section of the bottom of the gearbox: the black overflow pipe stands up inside the main drain hole. When filling, oil is pumped up through the pipe and spills into the gearbox. When setting the level, any oil above the top of the pipe runs back down through it and out of the drain hole." width="720">
+The DQ500 is filled from **underneath**: the fill adapter screws into the main drain hole, with the **overflow pipe** screwed in. The overflow pipe sets the level. With the oil at the right temperature, the level is correct when a little oil keeps running out of the pipe ([ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm), which also has VW's pictures of the fill and level check).
 
 1. Fit the **new oil filter and new O-ring** on top.
 2. **Screw the overflow pipe back in all the way, until it stops.** I did it up to **3 Nm** with the 8 mm hex, which is also the published figure for the related 0GC gearbox ([ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm)). It should screw in smoothly by hand most of the way; don't force it. If it's loose or missing, it can't hold the oil at the right height and the level will come out wrong.
-3. Screw the fill adapter into the drain hole and pump in about **5–5.5 L**. I used the [bottle trick](#filling-without-a-pump-the-bottle-trick) below instead of a pump.
+3. Screw the fill adapter into the drain hole and put in about **5–5.5 L**. I used the [bottle trick](#filling-without-a-pump-the-bottle-trick) below, not a pump.
 4. Refit the main drain plug for now. You'll open it again to set the level.
 
 #### Filling without a pump: the bottle trick
 
-**Avoid the Penrite Little Mate pump (EQLMP).** Mine was brand new and pumped masses of metal flakes straight into the fresh oil. You can see the glitter through the whole pan here, and I had to drain it all and start again. It's junk: don't let one near a DSG.
+**Don't use a pump with metal parts in it.** I tried two hand pumps and both put metal flakes into the fresh oil. The first was a DSG fill kit from eBay for about **A$45**: a lever-action hand pump with a metal pump head on a white plastic tank, sold with a red case of fill adapters. It absolutely loaded the oil with metal shavings. You can see the glitter through the whole pan here. I had to drain it all and start again. A brand-new **Penrite Little Mate (EQLMP)** was no better. Don't let either near a DSG.
 
-<img src="images/06-metal-flakes-from-pump.jpg" alt="Drain pan of fresh DSG fluid full of fine glittering metal flakes from a new hand pump" width="420">
+<img src="images/06-metal-flakes-from-pump.jpg" alt="Drain pan of fresh DSG fluid full of fine glittering metal flakes from the new eBay hand pump" width="420">
 
-What worked instead, for essentially nothing:
+**The connectors are the part you actually need.** The eBay kit was still worth buying for one thing: its red case had all the adapters to connect a hose to the DQ500 drain hole, which are the hard part to find. Once you have an adapter and a hose, you don't need a pump at all. If you can't find a kit, you could probably 3D print an adapter (I haven't tried it). Be very gentle screwing a printed one into the drain hole.
+
+With the adapter and hose, this worked well and cost essentially nothing:
 
 1. Drill **two holes** in the lid of one of the oil bottles.
 2. Push the **fill hose** through one hole **all the way to the bottom** of the bottle. The other end goes to the adapter in the gearbox drain hole.
@@ -383,7 +379,7 @@ All of these showed up on my car during the relearn, and none turned out to be a
 
 ## Tips I wish I'd known
 
-- **Don't use the Penrite Little Mate pump.** My brand-new one put masses of metal flakes into the fresh oil, so I had to drain it and refill with clean oil. Metal in the oil is one of the things that kills these sensors. Either pump some fluid into a clean glass jar first and check it, or skip the pump and use the [compressed-air bottle trick](#filling-without-a-pump-the-bottle-trick).
+- **Don't use a pump with metal parts in it.** Both pumps I tried (an A$45 eBay kit, then a new Penrite Little Mate) put metal flakes into the fresh oil, so I had to drain it and refill with clean oil. Metal in the oil is one of the things that kills these sensors. Buy a kit for its **connectors**, then skip the pump and use the [compressed-air bottle trick](#filling-without-a-pump-the-bottle-trick).
 - **Screw the overflow pipe in all the way, to 3 Nm.** Mine is black. The workshop info for the related 0GC gearbox describes beige and red pipes with slightly different level checks, but says nothing about a black one. It does list 3 Nm for the pipe and says to screw it in until it stops, so that's what I did, and I set the level with the pipe fully in, as above.
 - **Replace the oil filter O-ring, not just the filter.**
 - **Start the engine before going into Basic Settings.** Cheap scan tools show a generic communication error when the gearbox refuses a function.
@@ -414,4 +410,4 @@ All of these showed up on my car during the relearn, and none turned out to be a
 - [STR Performance: DQ500 fluid and filter kit](https://strperformance.com/en/dsg-box-drain-pack/12808-dsg-gearbox-oil-change-kit-for-dq500-dq400-and-dq400e-6-and-7-speed-models-oil-filter-seals-100-genuine-vw-audi-part.html) · [Tridon TSW011](https://www.supercheapauto.com.au/p/tridon-tridon-oil-drain-plug-washer-pair-tsw011/626603.html)
 - [OBDeleven: Basic settings plans](https://obdeleven.com/features/features-basic-settings) · [Ross-Tech HEX-V2](https://ross-tech.com/vcds/hex-v2.php)
 
-Diagrams are my own schematics, not traced from VW artwork, and aren't to scale. Photos are from my repair.
+Photos are from my repair. The two flowcharts are my own summaries of the steps in this guide. Pictures of the gearbox and mechatronic are linked from their sources rather than copied here.
