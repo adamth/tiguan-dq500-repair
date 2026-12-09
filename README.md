@@ -133,17 +133,23 @@ Whatever you use, it has to:
 
 ## Torque specs
 
-| Fastener | Torque | Source |
-| --- | --- | --- |
-| Control unit to hydraulic block, **short** screws 1 and 4 | 6 Nm, then 8 Nm + 30° | DQ500 ([Actronics](https://cdn.actronics.nl/media/attachment/instructions_dq500_uk.pdf)) |
-| Control unit to hydraulic block, **long** screws 2 and 3 | 4.5 Nm, then 5 Nm + 25° | DQ500 ([Actronics](https://cdn.actronics.nl/media/attachment/instructions_dq500_uk.pdf)) |
-| Contact plate (12 screws, in number order 1→12) | 2 Nm, then 3 Nm + 30° | DQ500 ([Actronics](https://cdn.actronics.nl/media/attachment/instructions_dq500_uk.pdf)) |
-| Mechatronic to gearbox (9 bolts, in sequence) | Hand-tight, 8 Nm, then +45° | 0GC ([ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm)) |
-| Mechatronic cover (4 bolts, diagonally in stages) | 8 Nm + 60° | 0GC ([ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm)) |
-| Mechatronic drain plug | 10 Nm + 45° (0GC) or 20 Nm (older DQ500 source): check | [ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm), [Q3 Owners Club](https://www.q3ownersclub.co.uk/threads/some-useful-info-to-service-the-dq500-transverse-mount-gearbox.6111/) |
-| Main drain plug | 45 Nm | DQ500 and 0GC |
-| Overflow pipe (inside the main drain hole) | Hand-tight, no more than 3 Nm | [Unitronic](https://www.getunitronic.com/hardware/images/UH013-DR2/installations/UH013DR2_UNITRONIC_DQ501_TCU_INSTALLATION_GUIDE_REV0001.pdf), [ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm) |
-| Oil filter housing | 20 Nm; it's plastic, don't overdo it | [STR](https://strperformance.com/en/dsg-box-drain-pack/12808-dsg-gearbox-oil-change-kit-for-dq500-dq400-and-dq400e-6-and-7-speed-models-oil-filter-seals-100-genuine-vw-audi-part.html) |
+Every bolt in the job, in the order you'll tighten them on the way back together. Where there are two stages, take **every** bolt in the group to stage 1 before starting stage 2. "+30°" means turn a further 30° after reaching the torque, so use an angle gauge.
+
+| # | Fastener | Qty | Tool | Torque | Order | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Control unit to hydraulic block, **short** screws (1 and 4) | 2 | T30 | Stage 1: **6 Nm**<br>Stage 2: **8 Nm + 30°** | Back in their original holes | DQ500, [Actronics](https://cdn.actronics.nl/media/attachment/instructions_dq500_uk.pdf) |
+| 2 | Control unit to hydraulic block, **long** screws (2 and 3) | 2 | T30 | Stage 1: **4.5 Nm**<br>Stage 2: **5 Nm + 25°** | Back in their original holes | DQ500, [Actronics](https://cdn.actronics.nl/media/attachment/instructions_dq500_uk.pdf) |
+| 3 | Contact plate screws | 12 | T20 | Stage 1: **2 Nm**<br>Stage 2: **3 Nm + 30°** | 1 → 12 at each stage ([picture](https://cdn1.ecu.de/im/1/6/r/cms/mechatronik_zerlegen_und_komplettieren_15_.jpg)) | DQ500, [Actronics](https://cdn.actronics.nl/media/attachment/instructions_dq500_uk.pdf) |
+| 4 | Mechatronic to gearbox | 9 | T30 | Hand-tight, then **8 Nm**, then **+45°** | Numbered sequence ([picture](https://cdn1.ecu.de/im/1/6/r/cms/mechatronik_einbauen.jpg)) | 0GC, [ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm) |
+| 5 | Mechatronic cover (pan) | 4 | 10 mm | **8 Nm + 60°** | Diagonally, in stages | 0GC, [ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm) |
+| 6 | Mechatronic drain plug (side of the case) | 1 | M8 triple-square | **10 Nm + 45°** (0GC) or **20 Nm** (older DQ500 source) | – | Sources disagree: [ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm), [Q3 OC](https://www.q3ownersclub.co.uk/threads/some-useful-info-to-service-the-dq500-transverse-mount-gearbox.6111/) |
+| 7 | Oil filter housing (top of the gearbox) | 1 | 24 mm | **20 Nm**. It's plastic, so don't overdo it | – | [STR](https://strperformance.com/en/dsg-box-drain-pack/12808-dsg-gearbox-oil-change-kit-for-dq500-dq400-and-dq400e-6-and-7-speed-models-oil-filter-seals-100-genuine-vw-audi-part.html) |
+| 8 | Overflow pipe (inside the main drain hole) | 1 | 8 mm hex | **Hand-tight**, no more than 3 Nm | Before you start filling | [Unitronic](https://www.getunitronic.com/hardware/images/UH013-DR2/installations/UH013DR2_UNITRONIC_DQ501_TCU_INSTALLATION_GUIDE_REV0001.pdf), [ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm) |
+| 9 | Main drain plug | 1 | 14 mm hex | **45 Nm** | After the level is set | DQ500 and 0GC, [Q3 OC](https://www.q3ownersclub.co.uk/threads/some-useful-info-to-service-the-dq500-transverse-mount-gearbox.6111/), [ecu.eu](https://ecu.eu/dq381-dq500---technical-workshop-information-303.htm) |
+
+**DQ500** = published for this gearbox. **0GC** = published for the closely related DQ381, which uses the same control unit and layout; confirm in VW's 0DL manual if you can.
+
+The belly pan, airbox and any trim you removed for access aren't torque-critical. Just do them up snug.
 
 The bolt numbering is only published as pictures. Have these open at the bench: [control unit screws](https://cdn1.ecu.de/im/1/6/r/cms/mechatronik_zerlegen_und_komplettieren_12_.jpg) · [contact plate](https://cdn1.ecu.de/im/1/6/r/cms/mechatronik_zerlegen_und_komplettieren_15_.jpg) · [mechatronic bolts](https://cdn1.ecu.de/im/1/6/r/cms/mechatronik_einbauen.jpg) · [cover bolts](https://cdn1.ecu.de/im/1/6/r/cms/mechatronikoelwanne_aus-_und_einbauen_oben_rechts_.jpg). The [Actronics PDF](https://cdn.actronics.nl/media/attachment/instructions_dq500_uk.pdf) has the same pictures (Steps 12 and 15).
 
