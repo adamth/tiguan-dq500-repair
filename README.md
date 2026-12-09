@@ -276,7 +276,7 @@ The mechatronic is three layers stacked together: the contact plate, the hydraul
 
 <img src="images/11-new-sensors-soldered.jpg" alt="Close-up of the two new clutch pressure sensors soldered onto the control unit board, with shiny fresh solder on the joints" width="420">
 
-*My two new sensors soldered in. The shiny parts are the fresh solder; the leg extenders are underneath and hard to see.*
+*My two new sensors soldered in. The shiny parts are the fresh solder; the leg extenders aren't really visible.*
 
 ### 5. Put it back together
 
